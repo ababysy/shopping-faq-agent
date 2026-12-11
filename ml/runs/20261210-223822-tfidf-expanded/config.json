@@ -1,0 +1,16 @@
+{
+  "model": "tfidf-logreg",
+  "name": "tfidf-expanded",
+  "data_dir": "data\\processed_expanded",
+  "C": 5.0,
+  "class_weights": true,
+  "max_features": 30000,
+  "ngram_range": [
+    1,
+    3
+  ],
+  "seed": 42,
+  "train_size": 5810,
+  "dev_size": 126,
+  "test_size": 272
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "sku": "WOM-001",
+    "name": "真丝衬衫",
+    "category": "女装",
+    "price": 529.0,
+    "description": "女装 · 真丝衬衫。羊毛混纺材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-002",
+    "name": "羊毛针织衫",
+    "category": "女装",
+    "price": 599.0,
+    "description": "女装 · 羊毛针织衫。牛皮材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-003",
+    "name": "高腰阔腿裤",
+    "category": "女装",
+    "price": 269.0,
+    "description": "女装 · 高腰阔腿裤。真丝材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-004",
+    "name": "风衣外套",
+    "category": "女装",
+    "price": 189.0,
+    "description": "女装 · 风衣外套。羊毛混纺材质，长款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-005",
+    "name": "碎花连衣裙",
+    "category": "女装",
+    "price": 399.0,
+    "description": "女装 · 碎花连衣裙。棉材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-006",
+    "name": "棉麻半身裙",
+    "category": "女装",
+    "price": 179.0,
+    "description": "女装 · 棉麻半身裙。聚酯纤维材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-007",
+    "name": "短款羽绒服",
+    "category": "女装",
+    "price": 449.0,
+    "description": "女装 · 短款羽绒服。棉材质，长款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "WOM-008",
+    "name": "基础款T恤",
+    "category": "女装",
+    "price": 249.0,
+    "description": "女装 · 基础款T恤。亚麻材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-009",
+    "name": "牛津纺衬衫",
+    "category": "男装",
+    "price": 379.0,
+    "description": "男装 · 牛津纺衬衫。牛皮材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-010",
+    "name": "纯棉圆领T恤",
+    "category": "男装",
+    "price": 579.0,
+    "description": "男装 · 纯棉圆领T恤。真丝材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-011",
+    "name": "修身牛仔裤",
+    "category": "男装",
+    "price": 369.0,
+    "description": "男装 · 修身牛仔裤。帆布材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-012",
+    "name": "休闲西装外套",
+    "category": "男装",
+    "price": 189.0,
+    "description": "男装 · 休闲西装外套。聚酯纤维材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-013",
+    "name": "抓绒卫衣",
+    "category": "男装",
+    "price": 159.0,
+    "description": "男装 · 抓绒卫衣。羊毛混纺材质，短款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-014",
+    "name": "商务Polo衫",
+    "category": "男装",
+    "price": 159.0,
+    "description": "男装 · 商务Polo衫。帆布材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-015",
+    "name": "轻量羽绒服",
+    "category": "男装",
+    "price": 479.0,
+    "description": "男装 · 轻量羽绒服。牛皮材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "MEN-016",
+    "name": "工装长裤",
+    "category": "男装",
+    "price": 559.0,
+    "description": "男装 · 工装长裤。羽绒材质，长款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-017",
+    "name": "小白鞋",
+    "category": "鞋靴",
+    "price": 309.0,
+    "description": "鞋靴 · 小白鞋。亚麻材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-018",
+    "name": "复古跑鞋",
+    "category": "鞋靴",
+    "price": 529.0,
+    "description": "鞋靴 · 复古跑鞋。帆布材质，长款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-019",
+    "name": "切尔西靴",
+    "category": "鞋靴",
+    "price": 399.0,
+    "description": "鞋靴 · 切尔西靴。羊毛混纺材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-020",
+    "name": "乐福鞋",
+    "category": "鞋靴",
+    "price": 449.0,
+    "description": "鞋靴 · 乐福鞋。牛皮材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-021",
+    "name": "帆布鞋",
+    "category": "鞋靴",
+    "price": 449.0,
+    "description": "鞋靴 · 帆布鞋。羊毛混纺材质，短款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-022",
+    "name": "厚底短靴",
+    "category": "鞋靴",
+    "price": 509.0,
+    "description": "鞋靴 · 厚底短靴。羽绒材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-023",
+    "name": "凉拖",
+    "category": "鞋靴",
+    "price": 619.0,
+    "description": "鞋靴 · 凉拖。真丝材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "SHO-024",
+    "name": "登山靴",
+    "category": "鞋靴",
+    "price": 609.0,
+    "description": "鞋靴 · 登山靴。聚酯纤维材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-025",
+    "name": "通勤托特包",
+    "category": "箱包",
+    "price": 469.0,
+    "description": "箱包 · 通勤托特包。羊毛混纺材质，长款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-026",
+    "name": "双肩背包",
+    "category": "箱包",
+    "price": 339.0,
+    "description": "箱包 · 双肩背包。聚酯纤维材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-027",
+    "name": "链条小方包",
+    "category": "箱包",
+    "price": 719.0,
+    "description": "箱包 · 链条小方包。亚麻材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-028",
+    "name": "旅行登机箱",
+    "category": "箱包",
+    "price": 839.0,
+    "description": "箱包 · 旅行登机箱。聚酯纤维材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-029",
+    "name": "帆布斜挎包",
+    "category": "箱包",
+    "price": 539.0,
+    "description": "箱包 · 帆布斜挎包。棉材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-030",
+    "name": "手拿包",
+    "category": "箱包",
+    "price": 169.0,
+    "description": "箱包 · 手拿包。帆布材质，短款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-031",
+    "name": "电脑包",
+    "category": "箱包",
+    "price": 469.0,
+    "description": "箱包 · 电脑包。羊毛混纺材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "BAG-032",
+    "name": "腰包",
+    "category": "箱包",
+    "price": 849.0,
+    "description": "箱包 · 腰包。帆布材质，宽松版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-033",
+    "name": "羊毛围巾",
+    "category": "配饰",
+    "price": 349.0,
+    "description": "配饰 · 羊毛围巾。亚麻材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-034",
+    "name": "棒球帽",
+    "category": "配饰",
+    "price": 329.0,
+    "description": "配饰 · 棒球帽。真丝材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-035",
+    "name": "真皮皮带",
+    "category": "配饰",
+    "price": 119.0,
+    "description": "配饰 · 真皮皮带。聚酯纤维材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-036",
+    "name": "太阳镜",
+    "category": "配饰",
+    "price": 389.0,
+    "description": "配饰 · 太阳镜。牛皮材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-037",
+    "name": "珍珠耳环",
+    "category": "配饰",
+    "price": 309.0,
+    "description": "配饰 · 珍珠耳环。亚麻材质，直筒版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-038",
+    "name": "简约手表",
+    "category": "配饰",
+    "price": 179.0,
+    "description": "配饰 · 简约手表。真丝材质，长款版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-039",
+    "name": "针织手套",
+    "category": "配饰",
+    "price": 349.0,
+    "description": "配饰 · 针织手套。羊毛混纺材质，修身版型，支持7天无理由退换。",
+    "status": "on_sale"
+  },
+  {
+    "sku": "ACC-040",
+    "name": "真丝方巾",
+    "category": "配饰",
+    "price": 109.0,
+    "description": "配饰 · 真丝方巾。真丝材质，常规版型，支持7天无理由退换。",
+    "status": "on_sale"
+  }
+]

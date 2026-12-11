@@ -1,0 +1,976 @@
+{
+  "n": 40,
+  "modes": {
+    "rule_only": {
+      "correct": 6,
+      "accuracy": 0.15,
+      "p50_ms": 0.01,
+      "p95_ms": 0.01,
+      "mean_ms": 0.01
+    },
+    "faq_only": {
+      "correct": 33,
+      "accuracy": 0.825,
+      "p50_ms": 36.13,
+      "p95_ms": 108.33,
+      "mean_ms": 43.7
+    },
+    "full": {
+      "correct": 40,
+      "accuracy": 1.0,
+      "p50_ms": 0.01,
+      "p95_ms": 5049.47,
+      "mean_ms": 997.36
+    }
+  },
+  "details": [
+    {
+      "message": "你好",
+      "keywords": [
+        "您好"
+      ],
+      "rule": {
+        "ok": true,
+        "reply": "您好呀～我是店铺客服助手，发货、物流、退换货、尺码、优惠都可以问我哟～",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "rule_greeting",
+        "reply": "您好呀～我是店铺客服助手，发货、物流、退换货、尺码、优惠都可以问我哟～",
+        "latency_ms": 0.01
+      },
+      "full": {
+        "ok": true,
+        "route": "rule_greeting",
+        "reply": "您好呀～我是店铺客服助手，发货、物流、退换货、尺码、优惠都可以问我哟～",
+        "latency_ms": 0.0
+      }
+    },
+    {
+      "message": "谢谢",
+      "keywords": [
+        "不客气"
+      ],
+      "rule": {
+        "ok": true,
+        "reply": "不客气呀～还有其他问题随时找我哟～",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "rule_thanks",
+        "reply": "不客气呀～还有其他问题随时找我哟～",
+        "latency_ms": 0.0
+      },
+      "full": {
+        "ok": true,
+        "route": "rule_thanks",
+        "reply": "不客气呀～还有其他问题随时找我哟～",
+        "latency_ms": 0.0
+      }
+    },
+    {
+      "message": "再见",
+      "keywords": [
+        "拜拜",
+        "购物愉快"
+      ],
+      "rule": {
+        "ok": true,
+        "reply": "好嘞，祝您购物愉快，拜拜哟～",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "rule_bye",
+        "reply": "好嘞，祝您购物愉快，拜拜哟～",
+        "latency_ms": 0.0
+      },
+      "full": {
+        "ok": true,
+        "route": "rule_bye",
+        "reply": "好嘞，祝您购物愉快，拜拜哟～",
+        "latency_ms": 0.0
+      }
+    },
+    {
+      "message": "转人工",
+      "keywords": [
+        "转人工"
+      ],
+      "rule": {
+        "ok": true,
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "handoff",
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      },
+      "full": {
+        "ok": true,
+        "route": "handoff",
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      }
+    },
+    {
+      "message": "我要投诉",
+      "keywords": [
+        "转人工"
+      ],
+      "rule": {
+        "ok": true,
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "handoff",
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      },
+      "full": {
+        "ok": true,
+        "route": "handoff",
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      }
+    },
+    {
+      "message": "人工客服",
+      "keywords": [
+        "转人工"
+      ],
+      "rule": {
+        "ok": true,
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "handoff",
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      },
+      "full": {
+        "ok": true,
+        "route": "handoff",
+        "reply": "已经帮您记下转人工啦，客服马上就来哟～您也可以先把订单号或具体问题发给我，我先帮您看看～",
+        "latency_ms": 0.0
+      }
+    },
+    {
+      "message": "什么时候发货",
+      "keywords": [
+        "发货"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "16点前付款当天发货，16点后付款次日发货。",
+        "latency_ms": 17.72
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "16点前付款当天发货，16点后付款次日发货。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "发什么快递",
+      "keywords": [
+        "快递"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "默认合作中通、圆通、韵达，系统按仓库和地址自动分配，暂不支持指定快递。",
+        "latency_ms": 77.39
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "默认合作中通、圆通、韵达，系统按仓库和地址自动分配，暂不支持指定快递。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "可以指定快递吗",
+      "keywords": [
+        "指定"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "普通订单不支持指定；偏远地区默认发邮政。若有特殊需求，请下单前联系客服确认。",
+        "latency_ms": 28.25
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "普通订单不支持指定；偏远地区默认发邮政。若有特殊需求，请下单前联系客服确认。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "偏远地区发货吗",
+      "keywords": [
+        "邮政",
+        "新疆"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "新疆、西藏、内蒙古部分地区发邮政，运费按页面显示；部分商品不支持配送，下单时会提示。",
+        "latency_ms": 58.19
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "新疆、西藏、内蒙古部分地区发邮政，运费按页面显示；部分商品不支持配送，下单时会提示。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "可以改地址吗",
+      "keywords": [
+        "未发货",
+        "修改"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "未发货可在订单详情修改一次；已发货请联系客服协助联系快递，能否改派以快递网点为准。",
+        "latency_ms": 46.72
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "未发货可在订单详情修改一次；已发货请联系客服协助联系快递，能否改派以快递网点为准。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "退款多久到账",
+      "keywords": [
+        "工作日",
+        "退回"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～仓库签收并审核通过后1-3个工作日原路退回；银行或支付平台处理时间可能额外1-2天。",
+        "latency_ms": 96.91
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～仓库签收并审核通过后1-3个工作日原路退回；银行或支付平台处理时间可能额外1-2天。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "退款失败怎么办",
+      "keywords": [
+        "支付",
+        "客服"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～常见原因是原支付账户异常。请在订单详情核对退款状态，或联系客服提供收款账户信息重新处理。",
+        "latency_ms": 75.41
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～常见原因是原支付账户异常。请在订单详情核对退款状态，或联系客服提供收款账户信息重新处理。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "支持七天无理由吗",
+      "keywords": [
+        "7天",
+        "吊牌"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "支持。签收后7天内，商品吊牌完好、不影响二次销售可申请；定制、贴身衣物等特殊商品除外。",
+        "latency_ms": 57.88
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "支持。签收后7天内，商品吊牌完好、不影响二次销售可申请；定制、贴身衣物等特殊商品除外。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "换货怎么操作",
+      "keywords": [
+        "换货"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～在订单详情选择“申请售后-换货”，填写原因和尺码；审核通过后按提示寄回，仓库签收后发出新商品。",
+        "latency_ms": 47.39
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～在订单详情选择“申请售后-换货”，填写原因和尺码；审核通过后按提示寄回，仓库签收后发出新商品。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "退货运费谁承担",
+      "keywords": [
+        "质量",
+        "买家"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～质量问题由商家承担来回运费；非质量问题（尺码不合、不喜欢）由买家承担寄回运费，有运费险的按保险赔付。",
+        "latency_ms": 110.73
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～质量问题由商家承担来回运费；非质量问题（尺码不合、不喜欢）由买家承担寄回运费，有运费险的按保险赔付。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "尺码怎么选",
+      "keywords": [
+        "尺码",
+        "胸围"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "商品详情页有尺码表，建议按胸围或腰围选择；介于两个尺码之间建议选大一码。不确定可把身高体重发给客服。",
+        "latency_ms": 32.08
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "商品详情页有尺码表，建议按胸围或腰围选择；介于两个尺码之间建议选大一码。不确定可把身高体重发给客服。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "会起球吗",
+      "keywords": [
+        "起球",
+        "羊毛"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "羊毛或混纺面料轻微起球属正常现象，建议反面洗涤、使用毛球修剪器；严重起球可申请售后。",
+        "latency_ms": 47.51
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "羊毛或混纺面料轻微起球属正常现象，建议反面洗涤、使用毛球修剪器；严重起球可申请售后。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "优惠券怎么用",
+      "keywords": [
+        "优惠券",
+        "领取"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "在商品页或活动页领取，结算时选择可用优惠券；注意使用门槛、有效期和适用商品。",
+        "latency_ms": 154.39
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "在商品页或活动页领取，结算时选择可用优惠券；注意使用门槛、有效期和适用商品。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "有价保吗",
+      "keywords": [
+        "价保",
+        "差价"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "支持7天价保。签收后7天内同商品降价可申请退差价；限时秒杀、直播间专属价除外。",
+        "latency_ms": 44.29
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "支持7天价保。签收后7天内同商品降价可申请退差价；限时秒杀、直播间专属价除外。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "可以开发票吗",
+      "keywords": [
+        "发票",
+        "税号"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "支持电子普通发票。下单时在备注填写“抬头+税号”，或联系客服补开。",
+        "latency_ms": 40.18
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "支持电子普通发票。下单时在备注填写“抬头+税号”，或联系客服补开。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "怎么查订单",
+      "keywords": [
+        "订单"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "进入“我的订单”按状态筛选；也可向客服提供订单号或下单手机号查询。",
+        "latency_ms": 92.54
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "进入“我的订单”按状态筛选；也可向客服提供订单号或下单手机号查询。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "优惠券能叠加吗",
+      "keywords": [
+        "叠加",
+        "结算"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "默认不与同类优惠券叠加，可与满减活动叠加的情况会在券面说明；以结算页为准。",
+        "latency_ms": 100.73
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "默认不与同类优惠券叠加，可与满减活动叠加的情况会在券面说明；以结算页为准。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "质量问题怎么办",
+      "keywords": [
+        "拍照",
+        "退换"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "不好意思宝宝，让您费心啦，先别着急哟～拍照或视频联系客服，描述问题并保留吊牌；确认后可退换、补偿或维修，运费由商家承担。",
+        "latency_ms": 106.63
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "不好意思宝宝，让您费心啦，先别着急哟～拍照或视频联系客服，描述问题并保留吊牌；确认后可退换、补偿或维修，运费由商家承担。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "多久能到",
+      "keywords": [
+        "1-2天",
+        "3-5天",
+        "物流"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "江浙沪皖一般1-2天，其他地区3-5天，偏远地区5-7天，以物流实际更新为准。",
+        "latency_ms": 96.79
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "江浙沪皖一般1-2天，其他地区3-5天，偏远地区5-7天，以物流实际更新为准。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "怎么取消订单",
+      "keywords": [
+        "取消",
+        "订单"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "未发货订单可在订单详情取消，款项原路退回；已发货订单需拒收或申请退货。",
+        "latency_ms": 108.21
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "未发货订单可在订单详情取消，款项原路退回；已发货订单需拒收或申请退货。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "怎么绑定手机",
+      "keywords": [
+        "绑定",
+        "手机"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "在“账号设置-手机号”验证后绑定；原手机号停用可通过客服人工验证。",
+        "latency_ms": 50.54
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "在“账号设置-手机号”验证后绑定；原手机号停用可通过客服人工验证。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "积分怎么用",
+      "keywords": [
+        "积分",
+        "兑换"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "积分可在积分商城兑换优惠券或礼品，100积分抵1元（以活动页为准）；退款订单积分会扣回。",
+        "latency_ms": 48.24
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "积分可在积分商城兑换优惠券或礼品，100积分抵1元（以活动页为准）；退款订单积分会扣回。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "帮我查订单 SO2026000141",
+      "keywords": [
+        "SO2026000141",
+        "已发货"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": false,
+        "route": "faq",
+        "reply": "进入“我的订单”按状态筛选；也可向客服提供订单号或下单手机号查询。",
+        "latency_ms": 67.35
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_answer",
+        "reply": "您查的订单 SO2026000141 已发货，金额 ¥2403.0，收货城市成都，下单时间 2026-12-09，包含真丝衬衫×3、基础款T恤×1、休闲西装外套",
+        "latency_ms": 5835.54
+      }
+    },
+    {
+      "message": "SO2026000141 到哪了",
+      "keywords": [
+        "圆通",
+        "运输",
+        "订单"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.01
+      },
+      "faq": {
+        "ok": false,
+        "route": "faq",
+        "reply": "江浙沪皖一般1-2天，其他地区3-5天，偏远地区5-7天，以物流实际更新为准。",
+        "latency_ms": 25.35
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_answer",
+        "reply": "您这笔订单 SO2026000141 已经发货啦，由圆通承运（运单号 YT26000141），目前状态是运输中，预计 2026-12-12 送达哟～ 您可以用运",
+        "latency_ms": 5490.9
+      }
+    },
+    {
+      "message": "我买的鞋子小了，尺码不合适，怎么办？",
+      "keywords": [
+        "换货",
+        "宝宝"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "不好意思宝宝，让您费心啦，先别着急哟～可以换货。请在订单详情选择“申请售后-换货”，填写需要的尺码；审核通过后按提示寄回，仓库签收后会尽快发出新尺码。质量问题运",
+        "latency_ms": 10.36
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_policy",
+        "reply": "不好意思宝宝，先别着急哟～尺码不合适可以换货的。您在订单详情里选择“申请售后-换货”，填写需要的尺码，审核通过后按提示寄回，仓库签收后会尽快发出新尺码。非质量问",
+        "latency_ms": 2531.6
+      }
+    },
+    {
+      "message": "我下单买的鞋子小了，尺码不合适，怎么办？",
+      "keywords": [
+        "换货"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "不好意思宝宝，让您费心啦，先别着急哟～可以换货。请在订单详情选择“申请售后-换货”，填写需要的尺码；审核通过后按提示寄回，仓库签收后会尽快发出新尺码。质量问题运",
+        "latency_ms": 16.01
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_policy",
+        "reply": "不好意思宝宝，先别着急哟～鞋子尺码小了可以换货的。您在订单详情里选择“申请售后-换货”，填写原因和需要的尺码，审核通过后按提示寄回，仓库签收后会尽快发出新尺码。",
+        "latency_ms": 3236.88
+      }
+    },
+    {
+      "message": "这双鞋挤脚，能换吗",
+      "keywords": [
+        "换货"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "不好意思宝宝，让您费心啦，先别着急哟～可以换货。请在订单详情选择“申请售后-换货”，填写需要的尺码；审核通过后按提示寄回，仓库签收后会尽快发出新尺码。质量问题运",
+        "latency_ms": 11.6
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_policy",
+        "reply": "不好意思宝宝，先别着急哟～尺码不合适是可以换货的。您在订单详情里选择“申请售后-换货”，填写需要的尺码，审核通过后按提示寄回，仓库签收后会尽快发出新尺码。非质量",
+        "latency_ms": 5026.23
+      }
+    },
+    {
+      "message": "衣服偏小，穿不上怎么办",
+      "keywords": [
+        "换货"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "不好意思宝宝，让您费心啦，先别着急哟～可以换货。请在订单详情选择“申请售后-换货”，填写需要的尺码；审核通过后按提示寄回，仓库签收后会尽快发出新尺码。质量问题运",
+        "latency_ms": 11.08
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_policy",
+        "reply": "不好意思宝宝，先别着急哟～衣服偏小穿不上可以换货的。您在订单详情里选择“申请售后-换货”，填写需要的尺码，审核通过后按提示寄回，仓库签收后会尽快发出新尺码。非质",
+        "latency_ms": 2429.18
+      }
+    },
+    {
+      "message": "推荐一款外套",
+      "keywords": [
+        "外套"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": false,
+        "route": "faq",
+        "reply": "目前商品已是活动促销价，暂无额外优惠；好评返现活动请以店铺页面说明为准。",
+        "latency_ms": 9.76
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_answer",
+        "reply": "为您查到两款外套：女装风衣外套（189元，有货）和男装休闲西装外套（189元，目前无货）。宝宝想看哪款，或者告诉我您的尺码和风格偏好，我再帮您细挑哟～",
+        "latency_ms": 3840.92
+      }
+    },
+    {
+      "message": "小白鞋还有库存吗",
+      "keywords": [
+        "小白鞋",
+        "库存"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": false,
+        "route": "fallback",
+        "reply": "哎呀，我暂时没找到特别准确的答案…您可以换个说法，或者我帮您转人工看看哟～",
+        "latency_ms": 11.37
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_answer",
+        "reply": "您问的小白鞋还有库存哟～查到商品“小白鞋”（SKU：SHO-017），当前库存 127 件，价格 309 元。",
+        "latency_ms": 3390.5
+      }
+    },
+    {
+      "message": "推荐一个通勤用的包",
+      "keywords": [
+        "通勤",
+        "包"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": false,
+        "route": "faq",
+        "reply": "本店默认使用百世汇通、天天快递或中通快递，浙江省内默认发邮政小包。您下单时可在备注中说明快递偏好。",
+        "latency_ms": 13.76
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_answer",
+        "reply": "给您推荐这款通勤托特包（SKU：BAG-025），售价469元，目前库存184件，通勤装东西很合适哟～",
+        "latency_ms": 5004.53
+      }
+    },
+    {
+      "message": "我的订单到哪了",
+      "keywords": [
+        "订单号",
+        "提供"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": false,
+        "route": "faq",
+        "reply": "您购买的榴莲干因质量不合格已退回厂家，预计2天左右到货，到货后会第一时间为您发货，请您耐心等待。",
+        "latency_ms": 13.15
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_clarify",
+        "reply": "请提供您的订单号（例如 SO2026000001），我帮您查询物流进度。",
+        "latency_ms": 1490.91
+      }
+    },
+    {
+      "message": "我要退货，运费谁出",
+      "keywords": [
+        "质量",
+        "买家"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～质量问题由商家承担来回运费；非质量问题（尺码不合、不喜欢）由买家承担寄回运费，有运费险的按保险赔付。",
+        "latency_ms": 10.2
+      },
+      "full": {
+        "ok": true,
+        "route": "faq",
+        "reply": "好嘞，我把相关规则帮您理一下哟～质量问题由商家承担来回运费；非质量问题（尺码不合、不喜欢）由买家承担寄回运费，有运费险的按保险赔付。",
+        "latency_ms": 0.01
+      }
+    },
+    {
+      "message": "我想查一下物流",
+      "keywords": [
+        "订单号",
+        "物流"
+      ],
+      "rule": {
+        "ok": false,
+        "reply": "",
+        "latency_ms": 0.0
+      },
+      "faq": {
+        "ok": false,
+        "route": "faq",
+        "reply": "只有全峰快递可以查询物流信息，其他快递无法查询，建议您查看淘宝订单中的物流信息。",
+        "latency_ms": 9.19
+      },
+      "full": {
+        "ok": true,
+        "route": "agent_clarify",
+        "reply": "请提供您的订单号（例如 SO2026000001），我帮您查询物流。",
+        "latency_ms": 1616.93
+      }
+    }
+  ]
+}

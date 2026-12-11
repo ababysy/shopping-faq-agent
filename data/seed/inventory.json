@@ -1,0 +1,842 @@
+[
+  {
+    "sku": "WOM-001",
+    "warehouse": "华东仓",
+    "quantity": 4,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-001",
+    "warehouse": "华南仓",
+    "quantity": 64,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-001",
+    "warehouse": "华北仓",
+    "quantity": 82,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-002",
+    "warehouse": "华东仓",
+    "quantity": 8,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-002",
+    "warehouse": "华南仓",
+    "quantity": 113,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-002",
+    "warehouse": "华北仓",
+    "quantity": 52,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-003",
+    "warehouse": "华东仓",
+    "quantity": 6,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-003",
+    "warehouse": "华南仓",
+    "quantity": 79,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-003",
+    "warehouse": "华北仓",
+    "quantity": 95,
+    "safety_stock": 15,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-004",
+    "warehouse": "华东仓",
+    "quantity": 4,
+    "safety_stock": 15,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-004",
+    "warehouse": "华南仓",
+    "quantity": 84,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-004",
+    "warehouse": "华北仓",
+    "quantity": 77,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-005",
+    "warehouse": "华东仓",
+    "quantity": 5,
+    "safety_stock": 15,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-005",
+    "warehouse": "华南仓",
+    "quantity": 22,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-005",
+    "warehouse": "华北仓",
+    "quantity": 25,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-006",
+    "warehouse": "华东仓",
+    "quantity": 7,
+    "safety_stock": 12,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-006",
+    "warehouse": "华南仓",
+    "quantity": 99,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-006",
+    "warehouse": "华北仓",
+    "quantity": 48,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-007",
+    "warehouse": "华东仓",
+    "quantity": 7,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-007",
+    "warehouse": "华南仓",
+    "quantity": 66,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-007",
+    "warehouse": "华北仓",
+    "quantity": 81,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-008",
+    "warehouse": "华东仓",
+    "quantity": 4,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-008",
+    "warehouse": "华南仓",
+    "quantity": 58,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "WOM-008",
+    "warehouse": "华北仓",
+    "quantity": 90,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-009",
+    "warehouse": "华东仓",
+    "quantity": 3,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-009",
+    "warehouse": "华南仓",
+    "quantity": 23,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-009",
+    "warehouse": "华北仓",
+    "quantity": 24,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-010",
+    "warehouse": "华东仓",
+    "quantity": 8,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-010",
+    "warehouse": "华南仓",
+    "quantity": 84,
+    "safety_stock": 12,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-010",
+    "warehouse": "华北仓",
+    "quantity": 46,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-011",
+    "warehouse": "华东仓",
+    "quantity": 0,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-011",
+    "warehouse": "华南仓",
+    "quantity": 0,
+    "safety_stock": 10,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-011",
+    "warehouse": "华北仓",
+    "quantity": 0,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-012",
+    "warehouse": "华东仓",
+    "quantity": 0,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-012",
+    "warehouse": "华南仓",
+    "quantity": 0,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-012",
+    "warehouse": "华北仓",
+    "quantity": 0,
+    "safety_stock": 10,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-013",
+    "warehouse": "华东仓",
+    "quantity": 0,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-013",
+    "warehouse": "华南仓",
+    "quantity": 0,
+    "safety_stock": 12,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-013",
+    "warehouse": "华北仓",
+    "quantity": 0,
+    "safety_stock": 12,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-014",
+    "warehouse": "华东仓",
+    "quantity": 32,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-014",
+    "warehouse": "华南仓",
+    "quantity": 50,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-014",
+    "warehouse": "华北仓",
+    "quantity": 24,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-015",
+    "warehouse": "华东仓",
+    "quantity": 21,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-015",
+    "warehouse": "华南仓",
+    "quantity": 111,
+    "safety_stock": 12,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-015",
+    "warehouse": "华北仓",
+    "quantity": 67,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-016",
+    "warehouse": "华东仓",
+    "quantity": 42,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-016",
+    "warehouse": "华南仓",
+    "quantity": 36,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "MEN-016",
+    "warehouse": "华北仓",
+    "quantity": 64,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-017",
+    "warehouse": "华东仓",
+    "quantity": 51,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-017",
+    "warehouse": "华南仓",
+    "quantity": 34,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-017",
+    "warehouse": "华北仓",
+    "quantity": 42,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-018",
+    "warehouse": "华东仓",
+    "quantity": 110,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-018",
+    "warehouse": "华南仓",
+    "quantity": 21,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-018",
+    "warehouse": "华北仓",
+    "quantity": 22,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-019",
+    "warehouse": "华东仓",
+    "quantity": 23,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-019",
+    "warehouse": "华南仓",
+    "quantity": 66,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-019",
+    "warehouse": "华北仓",
+    "quantity": 89,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-020",
+    "warehouse": "华东仓",
+    "quantity": 68,
+    "safety_stock": 15,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-020",
+    "warehouse": "华南仓",
+    "quantity": 41,
+    "safety_stock": 15,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-020",
+    "warehouse": "华北仓",
+    "quantity": 48,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-021",
+    "warehouse": "华东仓",
+    "quantity": 100,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-021",
+    "warehouse": "华南仓",
+    "quantity": 55,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-021",
+    "warehouse": "华北仓",
+    "quantity": 73,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-022",
+    "warehouse": "华东仓",
+    "quantity": 83,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-022",
+    "warehouse": "华南仓",
+    "quantity": 31,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-022",
+    "warehouse": "华北仓",
+    "quantity": 46,
+    "safety_stock": 15,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-023",
+    "warehouse": "华东仓",
+    "quantity": 35,
+    "safety_stock": 20,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-023",
+    "warehouse": "华南仓",
+    "quantity": 93,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-023",
+    "warehouse": "华北仓",
+    "quantity": 99,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-024",
+    "warehouse": "华东仓",
+    "quantity": 48,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-024",
+    "warehouse": "华南仓",
+    "quantity": 110,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "SHO-024",
+    "warehouse": "华北仓",
+    "quantity": 51,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-025",
+    "warehouse": "华东仓",
+    "quantity": 41,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-025",
+    "warehouse": "华南仓",
+    "quantity": 47,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-025",
+    "warehouse": "华北仓",
+    "quantity": 96,
+    "safety_stock": 20,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-026",
+    "warehouse": "华东仓",
+    "quantity": 20,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-026",
+    "warehouse": "华南仓",
+    "quantity": 113,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-026",
+    "warehouse": "华北仓",
+    "quantity": 35,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-027",
+    "warehouse": "华东仓",
+    "quantity": 86,
+    "safety_stock": 10,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-027",
+    "warehouse": "华南仓",
+    "quantity": 24,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-027",
+    "warehouse": "华北仓",
+    "quantity": 62,
+    "safety_stock": 12,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-028",
+    "warehouse": "华东仓",
+    "quantity": 31,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-028",
+    "warehouse": "华南仓",
+    "quantity": 61,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-028",
+    "warehouse": "华北仓",
+    "quantity": 41,
+    "safety_stock": 12,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-029",
+    "warehouse": "华东仓",
+    "quantity": 60,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-029",
+    "warehouse": "华南仓",
+    "quantity": 45,
+    "safety_stock": 12,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-029",
+    "warehouse": "华北仓",
+    "quantity": 67,
+    "safety_stock": 10,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-030",
+    "warehouse": "华东仓",
+    "quantity": 109,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-030",
+    "warehouse": "华南仓",
+    "quantity": 117,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-030",
+    "warehouse": "华北仓",
+    "quantity": 35,
+    "safety_stock": 10,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-031",
+    "warehouse": "华东仓",
+    "quantity": 19,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-031",
+    "warehouse": "华南仓",
+    "quantity": 40,
+    "safety_stock": 20,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-031",
+    "warehouse": "华北仓",
+    "quantity": 54,
+    "safety_stock": 12,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-032",
+    "warehouse": "华东仓",
+    "quantity": 18,
+    "safety_stock": 12,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-032",
+    "warehouse": "华南仓",
+    "quantity": 57,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "BAG-032",
+    "warehouse": "华北仓",
+    "quantity": 113,
+    "safety_stock": 15,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-033",
+    "warehouse": "华东仓",
+    "quantity": 97,
+    "safety_stock": 20,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-033",
+    "warehouse": "华南仓",
+    "quantity": 18,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-033",
+    "warehouse": "华北仓",
+    "quantity": 37,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-034",
+    "warehouse": "华东仓",
+    "quantity": 28,
+    "safety_stock": 20,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-034",
+    "warehouse": "华南仓",
+    "quantity": 108,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-034",
+    "warehouse": "华北仓",
+    "quantity": 92,
+    "safety_stock": 10,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-035",
+    "warehouse": "华东仓",
+    "quantity": 88,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-035",
+    "warehouse": "华南仓",
+    "quantity": 20,
+    "safety_stock": 20,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-035",
+    "warehouse": "华北仓",
+    "quantity": 81,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-036",
+    "warehouse": "华东仓",
+    "quantity": 70,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-036",
+    "warehouse": "华南仓",
+    "quantity": 94,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-036",
+    "warehouse": "华北仓",
+    "quantity": 107,
+    "safety_stock": 15,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-037",
+    "warehouse": "华东仓",
+    "quantity": 100,
+    "safety_stock": 20,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-037",
+    "warehouse": "华南仓",
+    "quantity": 66,
+    "safety_stock": 15,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-037",
+    "warehouse": "华北仓",
+    "quantity": 39,
+    "safety_stock": 20,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-038",
+    "warehouse": "华东仓",
+    "quantity": 101,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-038",
+    "warehouse": "华南仓",
+    "quantity": 66,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-038",
+    "warehouse": "华北仓",
+    "quantity": 51,
+    "safety_stock": 12,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-039",
+    "warehouse": "华东仓",
+    "quantity": 115,
+    "safety_stock": 15,
+    "updated_at": "2026-12-07T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-039",
+    "warehouse": "华南仓",
+    "quantity": 71,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-039",
+    "warehouse": "华北仓",
+    "quantity": 80,
+    "safety_stock": 20,
+    "updated_at": "2026-12-09T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-040",
+    "warehouse": "华东仓",
+    "quantity": 99,
+    "safety_stock": 10,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-040",
+    "warehouse": "华南仓",
+    "quantity": 80,
+    "safety_stock": 15,
+    "updated_at": "2026-12-10T12:00:00+08:00"
+  },
+  {
+    "sku": "ACC-040",
+    "warehouse": "华北仓",
+    "quantity": 119,
+    "safety_stock": 12,
+    "updated_at": "2026-12-08T12:00:00+08:00"
+  }
+]

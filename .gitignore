@@ -1,0 +1,77 @@
+# ===== 密钥与本地配置 =====
+.env
+.env.*
+!.env.example
+.claude/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+
+# ===== 下载与缓存（不入库）=====
+_downloads/
+model_cache/
+
+# ===== 数据（原始大文件不入库）=====
+data/raw/*
+!data/raw/.gitkeep
+data/processed/augmented/*
+!data/processed/augmented/.gitkeep
+data/qdrant_local/
+
+# ===== 训练产物 =====
+ml/runs/**/model/
+ml/runs/**/*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+# 部署模型：ONNX 作为 Release 资产，仓库只保留 tokenizer 与下载说明
+models/*.onnx
+models/*.onnx.part
+models/*.onnx.data
+models/_test_dynamo.onnx*
+models/intent_rbt3_fp32/
+
+# ===== 演示视频（单独提交，不入库）=====
+demo/
+*.mp4
+
+# ===== 日志与临时文件 =====
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+~$*.docx
+dump.rdb
+《深度学习实践》大作业.pdf
+docs/assets/assignment_*.png
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 前端调试产物 =====
+node_modules/
+package-lock.json
+shots/
+
+# ===== 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo

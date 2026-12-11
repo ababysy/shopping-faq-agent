@@ -1,0 +1,18 @@
+{
+  "model": "rbt3-seed2024",
+  "model_path": "model_cache\\modelscope\\dienstag_rbt3",
+  "data_dir": "data\\processed_expanded",
+  "num_labels": 6,
+  "max_len": 64,
+  "batch_size": 16,
+  "class_weights": true,
+  "lr": 2e-05,
+  "epochs": 8,
+  "patience": 2,
+  "seed": 2024,
+  "train_size": 5810,
+  "dev_size": 126,
+  "test_size": 272,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

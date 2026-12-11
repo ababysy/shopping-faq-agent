@@ -1,0 +1,22 @@
+{
+  "model": "textcnn",
+  "vocab_size": 1537,
+  "embed_dim": 128,
+  "filter_sizes": [
+    2,
+    3,
+    4
+  ],
+  "num_filters": 100,
+  "dropout": 0.5,
+  "max_len": 32,
+  "batch_size": 64,
+  "lr": 0.001,
+  "epochs": 15,
+  "patience": 3,
+  "seed": 42,
+  "train_size": 1134,
+  "dev_size": 126,
+  "test_size": 272,
+  "device": "cuda"
+}

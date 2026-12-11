@@ -1,0 +1,25 @@
+{
+  "model": "textcnn",
+  "name": "textcnn-expanded",
+  "data_dir": "data\\processed_expanded",
+  "vocab_size": 4503,
+  "embed_dim": 128,
+  "filter_sizes": [
+    2,
+    3,
+    4
+  ],
+  "num_filters": 100,
+  "dropout": 0.5,
+  "max_len": 32,
+  "batch_size": 64,
+  "class_weights": true,
+  "lr": 0.001,
+  "epochs": 15,
+  "patience": 3,
+  "seed": 42,
+  "train_size": 5810,
+  "dev_size": 126,
+  "test_size": 272,
+  "device": "cuda"
+}

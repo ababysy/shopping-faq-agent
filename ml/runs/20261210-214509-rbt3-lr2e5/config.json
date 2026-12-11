@@ -1,0 +1,16 @@
+{
+  "model": "rbt3-lr2e5",
+  "model_path": "model_cache\\modelscope\\dienstag_rbt3",
+  "num_labels": 6,
+  "max_len": 64,
+  "batch_size": 16,
+  "lr": 2e-05,
+  "epochs": 8,
+  "patience": 2,
+  "seed": 42,
+  "train_size": 1134,
+  "dev_size": 126,
+  "test_size": 272,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

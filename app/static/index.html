@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software" data-radius="soft" data-buttons="pill" data-motion="on" data-mode="customer">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>墨问 · 店铺助手</title>
+  <meta name="description" content="电商客服 FAQ 自动应答与商家经营助手：顾客咨询、库存、补货、客户画像。">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">墨</span>
+        <div class="brand-text">
+          <strong>墨问</strong>
+          <span>店铺助手</span>
+        </div>
+      </div>
+
+      <div class="mode-switch" role="tablist" aria-label="选择使用端">
+        <button class="mode-btn is-active" type="button" data-mode="customer" role="tab" aria-selected="true">顾客端</button>
+        <button class="mode-btn" type="button" data-mode="merchant" role="tab" aria-selected="false">商家端</button>
+      </div>
+
+      <div class="side-block">
+        <p class="side-label">当前会话</p>
+        <p class="session-code" id="side-session">新会话</p>
+      </div>
+
+      <button class="side-new" id="side-new" type="button">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        新建会话
+      </button>
+
+      <div class="side-foot">
+        <span class="health"><span class="dot" id="health-dot"></span><span id="health-text">检查服务…</span></span>
+        <span class="version">v0.4</span>
+      </div>
+    </aside>
+
+    <main class="main" id="main-content" tabindex="-1">
+      <header class="topbar">
+        <div class="topbar-copy">
+          <p class="eyebrow" id="eyebrow">顾客咨询</p>
+          <h1 id="title">有什么可以帮您？</h1>
+          <p class="subtitle" id="subtitle">常见问题秒回，复杂问题交给 Agent。</p>
+        </div>
+        <div class="topbar-actions">
+          <span class="model-badge">DeepSeek · RAG</span>
+          <button class="ghost-btn" id="top-new" type="button">新会话</button>
+        </div>
+      </header>
+
+      <section class="metrics" id="metrics" hidden aria-label="商家库存指标">
+        <div class="metric"><span class="metric-label">总 SKU</span><strong id="metric-sku">—</strong></div>
+        <div class="metric"><span class="metric-label">总库存</span><strong id="metric-stock">—</strong></div>
+        <div class="metric"><span class="metric-label">低库存记录</span><strong id="metric-low">—</strong></div>
+        <div class="metric"><span class="metric-label">缺货 SKU</span><strong id="metric-out">—</strong></div>
+        <button class="metric-refresh" id="metric-refresh" type="button">刷新</button>
+      </section>
+
+      <div class="content-grid">
+        <section class="chat-panel" aria-label="对话">
+          <div class="messages" id="messages" aria-live="polite" aria-busy="false"></div>
+
+          <div class="composer">
+            <div class="quick-prompts" id="quick-prompts" aria-label="快捷问题"></div>
+            <form class="input-row" id="chat-form">
+              <textarea id="input" rows="1" placeholder="描述您的问题…" aria-label="输入消息"></textarea>
+              <button class="send-btn" id="send" type="submit" aria-label="发送消息">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+              </button>
+            </form>
+            <p class="composer-hint">Enter 发送 · Shift + Enter 换行</p>
+          </div>
+        </section>
+
+        <aside class="context-panel" aria-label="上下文信息">
+          <section class="panel-block">
+            <div class="panel-head"><h2>工具轨迹</h2><span id="trace-count">0</span></div>
+            <div class="tool-trace" id="tool-trace"><p class="empty">本轮还没有工具调用。</p></div>
+          </section>
+
+          <section class="panel-block">
+            <div class="panel-head"><h2>引用来源</h2><span id="source-count">0</span></div>
+            <div class="sources" id="sources"><p class="empty">暂无引用。</p></div>
+          </section>
+
+          <section class="panel-block session-block">
+            <div class="panel-head"><h2>会话</h2></div>
+            <dl class="session-list">
+              <div><dt>模式</dt><dd id="session-mode">顾客端</dd></div>
+              <div><dt>会话 ID</dt><dd id="session-id">—</dd></div>
+              <div><dt>状态</dt><dd class="session-state"><span class="dot is-ok"></span> 在线</dd></div>
+            </dl>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

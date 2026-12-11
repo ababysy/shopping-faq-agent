@@ -1,0 +1,36 @@
+[
+  {
+    "message": "帮我查订单 SO2026000141 到哪了",
+    "route": "agent_answer",
+    "ok": true,
+    "reply": "订单 SO2026000141 当前状态：已发货，金额 ¥2403.0，共 3 件商品。",
+    "tool_calls": [
+      "query_order",
+      "query_logistics",
+      "query_order",
+      "query_logistics",
+      "query_order",
+      "query_logistics"
+    ]
+  },
+  {
+    "message": "我买的鞋子小了，尺码不合适，怎么办？",
+    "route": "agent_policy",
+    "ok": true,
+    "reply": "不好意思宝宝，让您费心啦，先别着急哟～可以换货。请在订单详情选择“申请售后-换货”，填写需要的尺码；审核通过后按提示寄回，仓库签收后会尽快发出新尺码。质量问题运费由商家承担，非质量问题由买家承担寄回运费。",
+    "tool_calls": []
+  },
+  {
+    "message": "我要退货，运费谁出",
+    "route": "agent_policy",
+    "ok": true,
+    "reply": "不好意思宝宝，让您费心啦，先别着急哟～质量问题由商家承担来回运费；非质量问题（尺码不合、不喜欢）由买家承担寄回运费，有运费险的按保险赔付。",
+    "tool_calls": []
+  },
+  {
+    "message": "什么时候发货",
+    "route": "faq",
+    "ok": true,
+    "reply": "16点前付款当天发货，16点后付款次日发货。"
+  }
+]

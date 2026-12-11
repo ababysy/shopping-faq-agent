@@ -1,0 +1,9 @@
+{
+  "size_mb": 0.03,
+  "dim": 512,
+  "cosine_torch_vs_onnx": [
+    1.0,
+    1.0,
+    1.0
+  ]
+}

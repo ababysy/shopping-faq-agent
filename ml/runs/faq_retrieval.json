@@ -1,0 +1,268 @@
+{
+  "n": 20,
+  "recall@1": 0.95,
+  "recall@3": 1.0,
+  "mrr": 0.975,
+  "details": [
+    {
+      "query": "什么时候发货",
+      "expected_category": "发货时效",
+      "rank": 1,
+      "top1": {
+        "score": 0.9621287634069536,
+        "question": "什么时候发货？",
+        "answer": "16点前付款当天发货，16点后付款次日发货。",
+        "category": "发货时效",
+        "source": "public_dialogue",
+        "priority": 0
+      }
+    },
+    {
+      "query": "今天拍的能发货吗",
+      "expected_category": "发货时效",
+      "rank": 1,
+      "top1": {
+        "score": 0.9467751248632827,
+        "question": "现在拍下今天能发货吗？",
+        "answer": "活动期间48小时内发货。付款时间在15:00之前的订单当天发货，15:00之后的订单次日发货，最晚不超过48小时。",
+        "category": "发货时效",
+        "source": "public_dialogue",
+        "priority": 0
+      }
+    },
+    {
+      "query": "发什么快递",
+      "expected_category": "物流配送",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "发什么快递",
+        "answer": "默认合作中通、圆通、韵达，系统按仓库和地址自动分配，暂不支持指定快递。",
+        "category": "物流配送",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "可以指定快递吗",
+      "expected_category": "物流配送",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "可以指定快递吗",
+        "answer": "普通订单不支持指定；偏远地区默认发邮政。若有特殊需求，请下单前联系客服确认。",
+        "category": "物流配送",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "偏远地区发什么快递",
+      "expected_category": "物流配送",
+      "rank": 1,
+      "top1": {
+        "score": 0.8446527755000619,
+        "question": "偏远地区发货吗",
+        "answer": "新疆、西藏、内蒙古部分地区发邮政，运费按页面显示；部分商品不支持配送，下单时会提示。",
+        "category": "物流配送",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "可以改地址吗",
+      "expected_category": "物流配送",
+      "rank": 2,
+      "top1": {
+        "score": 0.9214107296219463,
+        "question": "怎么改地址",
+        "answer": "未发货订单在“我的订单-修改地址”自助修改；已发货订单联系客服协助。",
+        "category": "账号订单",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "退款多久到账",
+      "expected_category": "退款",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "退款多久到账",
+        "answer": "仓库签收并审核通过后1-3个工作日原路退回；银行或支付平台处理时间可能额外1-2天。",
+        "category": "退款",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "退款失败怎么办",
+      "expected_category": "退款",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "退款失败怎么办",
+        "answer": "常见原因是原支付账户异常。请在订单详情核对退款状态，或联系客服提供收款账户信息重新处理。",
+        "category": "退款",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "支持七天无理由吗",
+      "expected_category": "退换货",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "支持七天无理由吗",
+        "answer": "支持。签收后7天内，商品吊牌完好、不影响二次销售可申请；定制、贴身衣物等特殊商品除外。",
+        "category": "退换货",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "换货怎么操作",
+      "expected_category": "退换货",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "换货怎么操作",
+        "answer": "在订单详情选择“申请售后-换货”，填写原因和尺码；审核通过后按提示寄回，仓库签收后发出新商品。",
+        "category": "退换货",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "退货运费谁承担",
+      "expected_category": "退换货",
+      "rank": 1,
+      "top1": {
+        "score": 0.9657353030067969,
+        "question": "退换货运费谁承担",
+        "answer": "质量问题由商家承担来回运费；非质量问题（尺码不合、不喜欢）由买家承担寄回运费，有运费险的按保险赔付。",
+        "category": "退换货",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "尺码怎么选",
+      "expected_category": "尺码材质",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "尺码怎么选",
+        "answer": "商品详情页有尺码表，建议按胸围或腰围选择；介于两个尺码之间建议选大一码。不确定可把身高体重发给客服。",
+        "category": "尺码材质",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "会起球吗",
+      "expected_category": "尺码材质",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "会起球吗",
+        "answer": "羊毛或混纺面料轻微起球属正常现象，建议反面洗涤、使用毛球修剪器；严重起球可申请售后。",
+        "category": "尺码材质",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "优惠券怎么用",
+      "expected_category": "优惠活动",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "优惠券怎么用",
+        "answer": "在商品页或活动页领取，结算时选择可用优惠券；注意使用门槛、有效期和适用商品。",
+        "category": "优惠活动",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "有价保吗",
+      "expected_category": "优惠活动",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "有价保吗",
+        "answer": "支持7天价保。签收后7天内同商品降价可申请退差价；限时秒杀、直播间专属价除外。",
+        "category": "优惠活动",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "可以开发票吗",
+      "expected_category": "发票",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "可以开发票吗",
+        "answer": "支持电子普通发票。下单时在备注填写“抬头+税号”，或联系客服补开。",
+        "category": "发票",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "怎么查订单",
+      "expected_category": "账号订单",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "怎么查订单",
+        "answer": "进入“我的订单”按状态筛选；也可向客服提供订单号或下单手机号查询。",
+        "category": "账号订单",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "优惠券能叠加吗",
+      "expected_category": "优惠活动",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "优惠券能叠加吗",
+        "answer": "默认不与同类优惠券叠加，可与满减活动叠加的情况会在券面说明；以结算页为准。",
+        "category": "优惠活动",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "质量问题怎么办",
+      "expected_category": "退换货",
+      "rank": 1,
+      "top1": {
+        "score": 0.9938645270850062,
+        "question": "质量有问题怎么办",
+        "answer": "拍照或视频联系客服，描述问题并保留吊牌；确认后可退换、补偿或维修，运费由商家承担。",
+        "category": "退换货",
+        "source": "curated",
+        "priority": 1
+      }
+    },
+    {
+      "query": "多久能到",
+      "expected_category": "物流配送",
+      "rank": 1,
+      "top1": {
+        "score": 1.0,
+        "question": "多久能到",
+        "answer": "江浙沪皖一般1-2天，其他地区3-5天，偏远地区5-7天，以物流实际更新为准。",
+        "category": "物流配送",
+        "source": "curated",
+        "priority": 1
+      }
+    }
+  ]
+}

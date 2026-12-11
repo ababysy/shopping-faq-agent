@@ -1,0 +1,2104 @@
+[
+  {
+    "name": "黄鑫",
+    "phone_masked": "138****0001",
+    "phone_tail": "0001",
+    "member_level": "普通",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2026-09-24T12:00:00+08:00"
+  },
+  {
+    "name": "黄霞",
+    "phone_masked": "138****0002",
+    "phone_tail": "0002",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2025-08-01T12:00:00+08:00"
+  },
+  {
+    "name": "朱浩然",
+    "phone_masked": "138****0003",
+    "phone_tail": "0003",
+    "member_level": "银卡",
+    "tags": [
+      "通勤",
+      "高频复购"
+    ],
+    "created_at": "2025-06-22T12:00:00+08:00"
+  },
+  {
+    "name": "胡勇",
+    "phone_masked": "138****0004",
+    "phone_tail": "0004",
+    "member_level": "普通",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2026-07-24T12:00:00+08:00"
+  },
+  {
+    "name": "朱勇",
+    "phone_masked": "138****0005",
+    "phone_tail": "0005",
+    "member_level": "普通",
+    "tags": [
+      "价格敏感",
+      "品质偏好",
+      "沉睡客户",
+      "高频复购"
+    ],
+    "created_at": "2026-07-09T12:00:00+08:00"
+  },
+  {
+    "name": "高强",
+    "phone_masked": "138****0006",
+    "phone_tail": "0006",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "品质偏好",
+      "价格敏感"
+    ],
+    "created_at": "2025-08-31T12:00:00+08:00"
+  },
+  {
+    "name": "郭秀英",
+    "phone_masked": "138****0007",
+    "phone_tail": "0007",
+    "member_level": "金卡",
+    "tags": [
+      "运动",
+      "售后频繁",
+      "沉睡客户",
+      "价格敏感"
+    ],
+    "created_at": "2025-01-27T12:00:00+08:00"
+  },
+  {
+    "name": "周飞",
+    "phone_masked": "138****0008",
+    "phone_tail": "0008",
+    "member_level": "银卡",
+    "tags": [
+      "沉睡客户",
+      "售后频繁",
+      "运动",
+      "价格敏感"
+    ],
+    "created_at": "2026-08-23T12:00:00+08:00"
+  },
+  {
+    "name": "吴勇",
+    "phone_masked": "138****0009",
+    "phone_tail": "0009",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好",
+      "高频复购",
+      "价格敏感"
+    ],
+    "created_at": "2026-06-22T12:00:00+08:00"
+  },
+  {
+    "name": "陈勇",
+    "phone_masked": "138****0010",
+    "phone_tail": "0010",
+    "member_level": "普通",
+    "tags": [
+      "沉睡客户",
+      "价格敏感"
+    ],
+    "created_at": "2026-09-06T12:00:00+08:00"
+  },
+  {
+    "name": "朱超",
+    "phone_masked": "138****0011",
+    "phone_tail": "0011",
+    "member_level": "普通",
+    "tags": [
+      "通勤",
+      "价格敏感",
+      "沉睡客户",
+      "售后频繁"
+    ],
+    "created_at": "2025-09-06T12:00:00+08:00"
+  },
+  {
+    "name": "胡浩然",
+    "phone_masked": "138****0012",
+    "phone_tail": "0012",
+    "member_level": "银卡",
+    "tags": [
+      "售后频繁"
+    ],
+    "created_at": "2025-03-31T12:00:00+08:00"
+  },
+  {
+    "name": "胡霞",
+    "phone_masked": "138****0013",
+    "phone_tail": "0013",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "通勤"
+    ],
+    "created_at": "2025-09-07T12:00:00+08:00"
+  },
+  {
+    "name": "郭玉兰",
+    "phone_masked": "138****0014",
+    "phone_tail": "0014",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "售后频繁"
+    ],
+    "created_at": "2026-03-31T12:00:00+08:00"
+  },
+  {
+    "name": "周超",
+    "phone_masked": "138****0015",
+    "phone_tail": "0015",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "通勤",
+      "新客",
+      "售后频繁"
+    ],
+    "created_at": "2025-07-20T12:00:00+08:00"
+  },
+  {
+    "name": "陈芳",
+    "phone_masked": "138****0016",
+    "phone_tail": "0016",
+    "member_level": "普通",
+    "tags": [
+      "促销敏感",
+      "价格敏感",
+      "高频复购"
+    ],
+    "created_at": "2025-01-21T12:00:00+08:00"
+  },
+  {
+    "name": "朱强",
+    "phone_masked": "138****0017",
+    "phone_tail": "0017",
+    "member_level": "金卡",
+    "tags": [
+      "价格敏感"
+    ],
+    "created_at": "2026-02-17T12:00:00+08:00"
+  },
+  {
+    "name": "胡娟",
+    "phone_masked": "138****0018",
+    "phone_tail": "0018",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "通勤"
+    ],
+    "created_at": "2026-01-30T12:00:00+08:00"
+  },
+  {
+    "name": "朱艳",
+    "phone_masked": "138****0019",
+    "phone_tail": "0019",
+    "member_level": "银卡",
+    "tags": [
+      "价格敏感",
+      "品质偏好",
+      "促销敏感"
+    ],
+    "created_at": "2025-11-17T12:00:00+08:00"
+  },
+  {
+    "name": "黄鹏",
+    "phone_masked": "138****0020",
+    "phone_tail": "0020",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-10-10T12:00:00+08:00"
+  },
+  {
+    "name": "黄洋",
+    "phone_masked": "138****0021",
+    "phone_tail": "0021",
+    "member_level": "银卡",
+    "tags": [
+      "沉睡客户"
+    ],
+    "created_at": "2026-07-04T12:00:00+08:00"
+  },
+  {
+    "name": "林华",
+    "phone_masked": "138****0022",
+    "phone_tail": "0022",
+    "member_level": "普通",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2026-02-21T12:00:00+08:00"
+  },
+  {
+    "name": "孙磊",
+    "phone_masked": "138****0023",
+    "phone_tail": "0023",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2026-05-27T12:00:00+08:00"
+  },
+  {
+    "name": "吴丽",
+    "phone_masked": "138****0024",
+    "phone_tail": "0024",
+    "member_level": "普通",
+    "tags": [
+      "促销敏感",
+      "通勤"
+    ],
+    "created_at": "2025-09-30T12:00:00+08:00"
+  },
+  {
+    "name": "赵静",
+    "phone_masked": "138****0025",
+    "phone_tail": "0025",
+    "member_level": "普通",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2026-01-06T12:00:00+08:00"
+  },
+  {
+    "name": "罗鑫",
+    "phone_masked": "138****0026",
+    "phone_tail": "0026",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-11-20T12:00:00+08:00"
+  },
+  {
+    "name": "郭超",
+    "phone_masked": "138****0027",
+    "phone_tail": "0027",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2025-06-10T12:00:00+08:00"
+  },
+  {
+    "name": "徐娜",
+    "phone_masked": "138****0028",
+    "phone_tail": "0028",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购",
+      "通勤",
+      "母婴"
+    ],
+    "created_at": "2025-01-29T12:00:00+08:00"
+  },
+  {
+    "name": "高红",
+    "phone_masked": "138****0029",
+    "phone_tail": "0029",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好"
+    ],
+    "created_at": "2025-01-13T12:00:00+08:00"
+  },
+  {
+    "name": "周芳",
+    "phone_masked": "138****0030",
+    "phone_tail": "0030",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "通勤",
+      "售后频繁"
+    ],
+    "created_at": "2025-12-15T12:00:00+08:00"
+  },
+  {
+    "name": "黄雪",
+    "phone_masked": "138****0031",
+    "phone_tail": "0031",
+    "member_level": "金卡",
+    "tags": [
+      "运动",
+      "沉睡客户"
+    ],
+    "created_at": "2025-07-23T12:00:00+08:00"
+  },
+  {
+    "name": "马芳",
+    "phone_masked": "138****0032",
+    "phone_tail": "0032",
+    "member_level": "银卡",
+    "tags": [
+      "价格敏感",
+      "运动"
+    ],
+    "created_at": "2025-12-13T12:00:00+08:00"
+  },
+  {
+    "name": "杨霞",
+    "phone_masked": "138****0033",
+    "phone_tail": "0033",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "售后频繁"
+    ],
+    "created_at": "2025-03-10T12:00:00+08:00"
+  },
+  {
+    "name": "周刚",
+    "phone_masked": "138****0034",
+    "phone_tail": "0034",
+    "member_level": "普通",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2026-03-08T12:00:00+08:00"
+  },
+  {
+    "name": "朱霞",
+    "phone_masked": "138****0035",
+    "phone_tail": "0035",
+    "member_level": "普通",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2025-01-18T12:00:00+08:00"
+  },
+  {
+    "name": "林秀英",
+    "phone_masked": "138****0036",
+    "phone_tail": "0036",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2026-01-13T12:00:00+08:00"
+  },
+  {
+    "name": "黄明",
+    "phone_masked": "138****0037",
+    "phone_tail": "0037",
+    "member_level": "银卡",
+    "tags": [
+      "促销敏感",
+      "母婴"
+    ],
+    "created_at": "2025-07-14T12:00:00+08:00"
+  },
+  {
+    "name": "郭平",
+    "phone_masked": "138****0038",
+    "phone_tail": "0038",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "运动"
+    ],
+    "created_at": "2026-02-06T12:00:00+08:00"
+  },
+  {
+    "name": "吴艳",
+    "phone_masked": "138****0039",
+    "phone_tail": "0039",
+    "member_level": "普通",
+    "tags": [
+      "母婴"
+    ],
+    "created_at": "2026-07-11T12:00:00+08:00"
+  },
+  {
+    "name": "郭飞",
+    "phone_masked": "138****0040",
+    "phone_tail": "0040",
+    "member_level": "银卡",
+    "tags": [
+      "沉睡客户"
+    ],
+    "created_at": "2025-07-03T12:00:00+08:00"
+  },
+  {
+    "name": "周玉兰",
+    "phone_masked": "138****0041",
+    "phone_tail": "0041",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "沉睡客户"
+    ],
+    "created_at": "2026-01-11T12:00:00+08:00"
+  },
+  {
+    "name": "黄涛",
+    "phone_masked": "138****0042",
+    "phone_tail": "0042",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-05-13T12:00:00+08:00"
+  },
+  {
+    "name": "陈艳",
+    "phone_masked": "138****0043",
+    "phone_tail": "0043",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-04-23T12:00:00+08:00"
+  },
+  {
+    "name": "吴红",
+    "phone_masked": "138****0044",
+    "phone_tail": "0044",
+    "member_level": "金卡",
+    "tags": [
+      "高频复购",
+      "价格敏感",
+      "售后频繁"
+    ],
+    "created_at": "2025-07-18T12:00:00+08:00"
+  },
+  {
+    "name": "林秀英",
+    "phone_masked": "138****0045",
+    "phone_tail": "0045",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-02-25T12:00:00+08:00"
+  },
+  {
+    "name": "林丽",
+    "phone_masked": "138****0046",
+    "phone_tail": "0046",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "高频复购",
+      "价格敏感"
+    ],
+    "created_at": "2026-06-08T12:00:00+08:00"
+  },
+  {
+    "name": "陈鑫",
+    "phone_masked": "138****0047",
+    "phone_tail": "0047",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "沉睡客户"
+    ],
+    "created_at": "2026-07-12T12:00:00+08:00"
+  },
+  {
+    "name": "郭飞",
+    "phone_masked": "138****0048",
+    "phone_tail": "0048",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好"
+    ],
+    "created_at": "2025-10-17T12:00:00+08:00"
+  },
+  {
+    "name": "高子涵",
+    "phone_masked": "138****0049",
+    "phone_tail": "0049",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "价格敏感",
+      "高频复购"
+    ],
+    "created_at": "2026-04-12T12:00:00+08:00"
+  },
+  {
+    "name": "赵艳",
+    "phone_masked": "138****0050",
+    "phone_tail": "0050",
+    "member_level": "银卡",
+    "tags": [
+      "沉睡客户"
+    ],
+    "created_at": "2026-05-17T12:00:00+08:00"
+  },
+  {
+    "name": "郭静",
+    "phone_masked": "138****0051",
+    "phone_tail": "0051",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "促销敏感",
+      "售后频繁"
+    ],
+    "created_at": "2026-10-08T12:00:00+08:00"
+  },
+  {
+    "name": "黄杰",
+    "phone_masked": "138****0052",
+    "phone_tail": "0052",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购",
+      "沉睡客户",
+      "售后频繁"
+    ],
+    "created_at": "2025-02-08T12:00:00+08:00"
+  },
+  {
+    "name": "马华",
+    "phone_masked": "138****0053",
+    "phone_tail": "0053",
+    "member_level": "银卡",
+    "tags": [
+      "通勤"
+    ],
+    "created_at": "2026-07-16T12:00:00+08:00"
+  },
+  {
+    "name": "郭勇",
+    "phone_masked": "138****0054",
+    "phone_tail": "0054",
+    "member_level": "银卡",
+    "tags": [
+      "新客",
+      "高频复购"
+    ],
+    "created_at": "2026-09-10T12:00:00+08:00"
+  },
+  {
+    "name": "杨鑫",
+    "phone_masked": "138****0055",
+    "phone_tail": "0055",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "高频复购"
+    ],
+    "created_at": "2025-07-19T12:00:00+08:00"
+  },
+  {
+    "name": "吴红",
+    "phone_masked": "138****0056",
+    "phone_tail": "0056",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好",
+      "促销敏感"
+    ],
+    "created_at": "2025-06-23T12:00:00+08:00"
+  },
+  {
+    "name": "高静",
+    "phone_masked": "138****0057",
+    "phone_tail": "0057",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "售后频繁",
+      "价格敏感"
+    ],
+    "created_at": "2026-08-09T12:00:00+08:00"
+  },
+  {
+    "name": "黄华",
+    "phone_masked": "138****0058",
+    "phone_tail": "0058",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2024-12-22T12:00:00+08:00"
+  },
+  {
+    "name": "周桂英",
+    "phone_masked": "138****0059",
+    "phone_tail": "0059",
+    "member_level": "普通",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2025-05-28T12:00:00+08:00"
+  },
+  {
+    "name": "高子涵",
+    "phone_masked": "138****0060",
+    "phone_tail": "0060",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "高频复购",
+      "促销敏感"
+    ],
+    "created_at": "2025-11-19T12:00:00+08:00"
+  },
+  {
+    "name": "朱娟",
+    "phone_masked": "138****0061",
+    "phone_tail": "0061",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-05-30T12:00:00+08:00"
+  },
+  {
+    "name": "徐超",
+    "phone_masked": "138****0062",
+    "phone_tail": "0062",
+    "member_level": "银卡",
+    "tags": [
+      "通勤",
+      "品质偏好"
+    ],
+    "created_at": "2026-10-04T12:00:00+08:00"
+  },
+  {
+    "name": "高静",
+    "phone_masked": "138****0063",
+    "phone_tail": "0063",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "通勤"
+    ],
+    "created_at": "2025-06-02T12:00:00+08:00"
+  },
+  {
+    "name": "李华",
+    "phone_masked": "138****0064",
+    "phone_tail": "0064",
+    "member_level": "金卡",
+    "tags": [
+      "通勤",
+      "价格敏感",
+      "沉睡客户"
+    ],
+    "created_at": "2025-05-29T12:00:00+08:00"
+  },
+  {
+    "name": "孙芳",
+    "phone_masked": "138****0065",
+    "phone_tail": "0065",
+    "member_level": "银卡",
+    "tags": [
+      "价格敏感",
+      "沉睡客户",
+      "售后频繁"
+    ],
+    "created_at": "2025-04-27T12:00:00+08:00"
+  },
+  {
+    "name": "陈子涵",
+    "phone_masked": "138****0066",
+    "phone_tail": "0066",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "价格敏感",
+      "沉睡客户"
+    ],
+    "created_at": "2026-06-01T12:00:00+08:00"
+  },
+  {
+    "name": "吴刚",
+    "phone_masked": "138****0067",
+    "phone_tail": "0067",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "沉睡客户",
+      "促销敏感"
+    ],
+    "created_at": "2025-07-26T12:00:00+08:00"
+  },
+  {
+    "name": "刘鹏",
+    "phone_masked": "138****0068",
+    "phone_tail": "0068",
+    "member_level": "银卡",
+    "tags": [
+      "售后频繁",
+      "品质偏好",
+      "促销敏感"
+    ],
+    "created_at": "2025-09-11T12:00:00+08:00"
+  },
+  {
+    "name": "林霞",
+    "phone_masked": "138****0069",
+    "phone_tail": "0069",
+    "member_level": "普通",
+    "tags": [
+      "通勤"
+    ],
+    "created_at": "2026-04-29T12:00:00+08:00"
+  },
+  {
+    "name": "罗平",
+    "phone_masked": "138****0070",
+    "phone_tail": "0070",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2026-02-01T12:00:00+08:00"
+  },
+  {
+    "name": "朱娟",
+    "phone_masked": "138****0071",
+    "phone_tail": "0071",
+    "member_level": "金卡",
+    "tags": [
+      "价格敏感",
+      "售后频繁"
+    ],
+    "created_at": "2026-01-09T12:00:00+08:00"
+  },
+  {
+    "name": "马桂英",
+    "phone_masked": "138****0072",
+    "phone_tail": "0072",
+    "member_level": "黑卡",
+    "tags": [
+      "新客",
+      "运动",
+      "品质偏好"
+    ],
+    "created_at": "2025-11-22T12:00:00+08:00"
+  },
+  {
+    "name": "徐刚",
+    "phone_masked": "138****0073",
+    "phone_tail": "0073",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "母婴",
+      "沉睡客户"
+    ],
+    "created_at": "2026-03-11T12:00:00+08:00"
+  },
+  {
+    "name": "马明",
+    "phone_masked": "138****0074",
+    "phone_tail": "0074",
+    "member_level": "普通",
+    "tags": [
+      "价格敏感",
+      "母婴",
+      "运动"
+    ],
+    "created_at": "2025-10-16T12:00:00+08:00"
+  },
+  {
+    "name": "胡华",
+    "phone_masked": "138****0075",
+    "phone_tail": "0075",
+    "member_level": "银卡",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2026-10-04T12:00:00+08:00"
+  },
+  {
+    "name": "陈平",
+    "phone_masked": "138****0076",
+    "phone_tail": "0076",
+    "member_level": "金卡",
+    "tags": [
+      "高频复购",
+      "运动"
+    ],
+    "created_at": "2026-07-31T12:00:00+08:00"
+  },
+  {
+    "name": "何子涵",
+    "phone_masked": "138****0077",
+    "phone_tail": "0077",
+    "member_level": "普通",
+    "tags": [
+      "通勤"
+    ],
+    "created_at": "2025-01-09T12:00:00+08:00"
+  },
+  {
+    "name": "陈静",
+    "phone_masked": "138****0078",
+    "phone_tail": "0078",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "通勤"
+    ],
+    "created_at": "2025-01-14T12:00:00+08:00"
+  },
+  {
+    "name": "张晨",
+    "phone_masked": "138****0079",
+    "phone_tail": "0079",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "运动",
+      "价格敏感"
+    ],
+    "created_at": "2025-02-16T12:00:00+08:00"
+  },
+  {
+    "name": "张勇",
+    "phone_masked": "138****0080",
+    "phone_tail": "0080",
+    "member_level": "银卡",
+    "tags": [
+      "沉睡客户",
+      "高频复购"
+    ],
+    "created_at": "2025-08-23T12:00:00+08:00"
+  },
+  {
+    "name": "刘飞",
+    "phone_masked": "138****0081",
+    "phone_tail": "0081",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2025-08-13T12:00:00+08:00"
+  },
+  {
+    "name": "杨红",
+    "phone_masked": "138****0082",
+    "phone_tail": "0082",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-09-24T12:00:00+08:00"
+  },
+  {
+    "name": "徐鑫",
+    "phone_masked": "138****0083",
+    "phone_tail": "0083",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "通勤"
+    ],
+    "created_at": "2026-06-14T12:00:00+08:00"
+  },
+  {
+    "name": "黄平",
+    "phone_masked": "138****0084",
+    "phone_tail": "0084",
+    "member_level": "普通",
+    "tags": [
+      "新客"
+    ],
+    "created_at": "2026-05-15T12:00:00+08:00"
+  },
+  {
+    "name": "张芳",
+    "phone_masked": "138****0085",
+    "phone_tail": "0085",
+    "member_level": "金卡",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2025-03-23T12:00:00+08:00"
+  },
+  {
+    "name": "陈勇",
+    "phone_masked": "138****0086",
+    "phone_tail": "0086",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "售后频繁"
+    ],
+    "created_at": "2024-12-28T12:00:00+08:00"
+  },
+  {
+    "name": "李浩然",
+    "phone_masked": "138****0087",
+    "phone_tail": "0087",
+    "member_level": "银卡",
+    "tags": [
+      "品质偏好",
+      "新客"
+    ],
+    "created_at": "2026-08-27T12:00:00+08:00"
+  },
+  {
+    "name": "高涛",
+    "phone_masked": "138****0088",
+    "phone_tail": "0088",
+    "member_level": "黑卡",
+    "tags": [
+      "通勤",
+      "售后频繁"
+    ],
+    "created_at": "2025-07-31T12:00:00+08:00"
+  },
+  {
+    "name": "吴洋",
+    "phone_masked": "138****0089",
+    "phone_tail": "0089",
+    "member_level": "黑卡",
+    "tags": [
+      "高频复购",
+      "沉睡客户",
+      "通勤"
+    ],
+    "created_at": "2025-04-04T12:00:00+08:00"
+  },
+  {
+    "name": "孙桂英",
+    "phone_masked": "138****0090",
+    "phone_tail": "0090",
+    "member_level": "普通",
+    "tags": [
+      "价格敏感",
+      "通勤"
+    ],
+    "created_at": "2026-02-02T12:00:00+08:00"
+  },
+  {
+    "name": "李桂英",
+    "phone_masked": "138****0091",
+    "phone_tail": "0091",
+    "member_level": "金卡",
+    "tags": [],
+    "created_at": "2025-02-28T12:00:00+08:00"
+  },
+  {
+    "name": "林雪",
+    "phone_masked": "138****0092",
+    "phone_tail": "0092",
+    "member_level": "金卡",
+    "tags": [
+      "沉睡客户",
+      "母婴"
+    ],
+    "created_at": "2026-03-31T12:00:00+08:00"
+  },
+  {
+    "name": "赵芳",
+    "phone_masked": "138****0093",
+    "phone_tail": "0093",
+    "member_level": "普通",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2025-02-06T12:00:00+08:00"
+  },
+  {
+    "name": "王杰",
+    "phone_masked": "138****0094",
+    "phone_tail": "0094",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2025-03-27T12:00:00+08:00"
+  },
+  {
+    "name": "孙玉兰",
+    "phone_masked": "138****0095",
+    "phone_tail": "0095",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "通勤"
+    ],
+    "created_at": "2026-05-15T12:00:00+08:00"
+  },
+  {
+    "name": "赵强",
+    "phone_masked": "138****0096",
+    "phone_tail": "0096",
+    "member_level": "银卡",
+    "tags": [
+      "品质偏好",
+      "促销敏感"
+    ],
+    "created_at": "2026-02-04T12:00:00+08:00"
+  },
+  {
+    "name": "杨艳",
+    "phone_masked": "138****0097",
+    "phone_tail": "0097",
+    "member_level": "金卡",
+    "tags": [
+      "售后频繁",
+      "母婴",
+      "高频复购"
+    ],
+    "created_at": "2025-07-19T12:00:00+08:00"
+  },
+  {
+    "name": "张强",
+    "phone_masked": "138****0098",
+    "phone_tail": "0098",
+    "member_level": "银卡",
+    "tags": [
+      "通勤"
+    ],
+    "created_at": "2025-04-19T12:00:00+08:00"
+  },
+  {
+    "name": "孙静",
+    "phone_masked": "138****0099",
+    "phone_tail": "0099",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2026-02-13T12:00:00+08:00"
+  },
+  {
+    "name": "郭丽",
+    "phone_masked": "138****0100",
+    "phone_tail": "0100",
+    "member_level": "普通",
+    "tags": [
+      "促销敏感",
+      "通勤"
+    ],
+    "created_at": "2025-01-26T12:00:00+08:00"
+  },
+  {
+    "name": "孙丽",
+    "phone_masked": "138****0101",
+    "phone_tail": "0101",
+    "member_level": "银卡",
+    "tags": [
+      "价格敏感",
+      "品质偏好",
+      "母婴"
+    ],
+    "created_at": "2025-02-24T12:00:00+08:00"
+  },
+  {
+    "name": "黄鹏",
+    "phone_masked": "138****0102",
+    "phone_tail": "0102",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "通勤",
+      "高频复购"
+    ],
+    "created_at": "2026-06-20T12:00:00+08:00"
+  },
+  {
+    "name": "王敏",
+    "phone_masked": "138****0103",
+    "phone_tail": "0103",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "促销敏感",
+      "沉睡客户"
+    ],
+    "created_at": "2025-05-09T12:00:00+08:00"
+  },
+  {
+    "name": "陈明",
+    "phone_masked": "138****0104",
+    "phone_tail": "0104",
+    "member_level": "普通",
+    "tags": [
+      "促销敏感",
+      "新客",
+      "通勤"
+    ],
+    "created_at": "2025-01-09T12:00:00+08:00"
+  },
+  {
+    "name": "刘雪",
+    "phone_masked": "138****0105",
+    "phone_tail": "0105",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "价格敏感",
+      "母婴"
+    ],
+    "created_at": "2026-04-02T12:00:00+08:00"
+  },
+  {
+    "name": "高秀英",
+    "phone_masked": "138****0106",
+    "phone_tail": "0106",
+    "member_level": "金卡",
+    "tags": [
+      "高频复购",
+      "母婴"
+    ],
+    "created_at": "2025-05-02T12:00:00+08:00"
+  },
+  {
+    "name": "孙敏",
+    "phone_masked": "138****0107",
+    "phone_tail": "0107",
+    "member_level": "普通",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2025-08-02T12:00:00+08:00"
+  },
+  {
+    "name": "张华",
+    "phone_masked": "138****0108",
+    "phone_tail": "0108",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-09-20T12:00:00+08:00"
+  },
+  {
+    "name": "徐勇",
+    "phone_masked": "138****0109",
+    "phone_tail": "0109",
+    "member_level": "黑卡",
+    "tags": [
+      "高频复购"
+    ],
+    "created_at": "2025-04-22T12:00:00+08:00"
+  },
+  {
+    "name": "赵桂英",
+    "phone_masked": "138****0110",
+    "phone_tail": "0110",
+    "member_level": "普通",
+    "tags": [
+      "母婴"
+    ],
+    "created_at": "2026-06-12T12:00:00+08:00"
+  },
+  {
+    "name": "罗娜",
+    "phone_masked": "138****0111",
+    "phone_tail": "0111",
+    "member_level": "普通",
+    "tags": [
+      "新客"
+    ],
+    "created_at": "2025-05-06T12:00:00+08:00"
+  },
+  {
+    "name": "周鑫",
+    "phone_masked": "138****0112",
+    "phone_tail": "0112",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-06-29T12:00:00+08:00"
+  },
+  {
+    "name": "李涛",
+    "phone_masked": "138****0113",
+    "phone_tail": "0113",
+    "member_level": "银卡",
+    "tags": [
+      "促销敏感"
+    ],
+    "created_at": "2025-12-14T12:00:00+08:00"
+  },
+  {
+    "name": "李磊",
+    "phone_masked": "138****0114",
+    "phone_tail": "0114",
+    "member_level": "普通",
+    "tags": [
+      "通勤"
+    ],
+    "created_at": "2025-05-21T12:00:00+08:00"
+  },
+  {
+    "name": "刘玉兰",
+    "phone_masked": "138****0115",
+    "phone_tail": "0115",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "品质偏好",
+      "高频复购"
+    ],
+    "created_at": "2025-08-05T12:00:00+08:00"
+  },
+  {
+    "name": "何勇",
+    "phone_masked": "138****0116",
+    "phone_tail": "0116",
+    "member_level": "金卡",
+    "tags": [],
+    "created_at": "2025-01-05T12:00:00+08:00"
+  },
+  {
+    "name": "何杰",
+    "phone_masked": "138****0117",
+    "phone_tail": "0117",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-09-09T12:00:00+08:00"
+  },
+  {
+    "name": "林晨",
+    "phone_masked": "138****0118",
+    "phone_tail": "0118",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-06-26T12:00:00+08:00"
+  },
+  {
+    "name": "高静",
+    "phone_masked": "138****0119",
+    "phone_tail": "0119",
+    "member_level": "金卡",
+    "tags": [
+      "促销敏感",
+      "新客"
+    ],
+    "created_at": "2026-09-04T12:00:00+08:00"
+  },
+  {
+    "name": "陈艳",
+    "phone_masked": "138****0120",
+    "phone_tail": "0120",
+    "member_level": "银卡",
+    "tags": [
+      "通勤",
+      "品质偏好"
+    ],
+    "created_at": "2026-01-13T12:00:00+08:00"
+  },
+  {
+    "name": "高平",
+    "phone_masked": "138****0121",
+    "phone_tail": "0121",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2026-07-16T12:00:00+08:00"
+  },
+  {
+    "name": "郭玉兰",
+    "phone_masked": "138****0122",
+    "phone_tail": "0122",
+    "member_level": "金卡",
+    "tags": [
+      "运动",
+      "沉睡客户",
+      "通勤"
+    ],
+    "created_at": "2025-11-28T12:00:00+08:00"
+  },
+  {
+    "name": "高明",
+    "phone_masked": "138****0123",
+    "phone_tail": "0123",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-12-25T12:00:00+08:00"
+  },
+  {
+    "name": "朱娟",
+    "phone_masked": "138****0124",
+    "phone_tail": "0124",
+    "member_level": "银卡",
+    "tags": [
+      "新客",
+      "运动"
+    ],
+    "created_at": "2026-09-03T12:00:00+08:00"
+  },
+  {
+    "name": "张雪",
+    "phone_masked": "138****0125",
+    "phone_tail": "0125",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "母婴",
+      "新客"
+    ],
+    "created_at": "2025-04-20T12:00:00+08:00"
+  },
+  {
+    "name": "王桂英",
+    "phone_masked": "138****0126",
+    "phone_tail": "0126",
+    "member_level": "金卡",
+    "tags": [
+      "高频复购",
+      "通勤"
+    ],
+    "created_at": "2025-11-13T12:00:00+08:00"
+  },
+  {
+    "name": "朱晨",
+    "phone_masked": "138****0127",
+    "phone_tail": "0127",
+    "member_level": "金卡",
+    "tags": [],
+    "created_at": "2026-01-20T12:00:00+08:00"
+  },
+  {
+    "name": "罗杰",
+    "phone_masked": "138****0128",
+    "phone_tail": "0128",
+    "member_level": "普通",
+    "tags": [
+      "新客"
+    ],
+    "created_at": "2025-01-07T12:00:00+08:00"
+  },
+  {
+    "name": "林勇",
+    "phone_masked": "138****0129",
+    "phone_tail": "0129",
+    "member_level": "银卡",
+    "tags": [
+      "品质偏好",
+      "母婴"
+    ],
+    "created_at": "2026-07-16T12:00:00+08:00"
+  },
+  {
+    "name": "周桂英",
+    "phone_masked": "138****0130",
+    "phone_tail": "0130",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好",
+      "促销敏感",
+      "价格敏感"
+    ],
+    "created_at": "2025-02-25T12:00:00+08:00"
+  },
+  {
+    "name": "周娜",
+    "phone_masked": "138****0131",
+    "phone_tail": "0131",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "促销敏感"
+    ],
+    "created_at": "2026-11-04T12:00:00+08:00"
+  },
+  {
+    "name": "杨晨",
+    "phone_masked": "138****0132",
+    "phone_tail": "0132",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "新客",
+      "价格敏感"
+    ],
+    "created_at": "2026-08-09T12:00:00+08:00"
+  },
+  {
+    "name": "何洋",
+    "phone_masked": "138****0133",
+    "phone_tail": "0133",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "新客",
+      "促销敏感"
+    ],
+    "created_at": "2025-12-26T12:00:00+08:00"
+  },
+  {
+    "name": "徐飞",
+    "phone_masked": "138****0134",
+    "phone_tail": "0134",
+    "member_level": "金卡",
+    "tags": [],
+    "created_at": "2026-09-18T12:00:00+08:00"
+  },
+  {
+    "name": "陈磊",
+    "phone_masked": "138****0135",
+    "phone_tail": "0135",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2024-12-20T12:00:00+08:00"
+  },
+  {
+    "name": "张艳",
+    "phone_masked": "138****0136",
+    "phone_tail": "0136",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "促销敏感",
+      "通勤"
+    ],
+    "created_at": "2026-02-04T12:00:00+08:00"
+  },
+  {
+    "name": "赵飞",
+    "phone_masked": "138****0137",
+    "phone_tail": "0137",
+    "member_level": "普通",
+    "tags": [
+      "通勤",
+      "高频复购"
+    ],
+    "created_at": "2026-01-24T12:00:00+08:00"
+  },
+  {
+    "name": "马霞",
+    "phone_masked": "138****0138",
+    "phone_tail": "0138",
+    "member_level": "普通",
+    "tags": [
+      "价格敏感",
+      "沉睡客户"
+    ],
+    "created_at": "2025-10-02T12:00:00+08:00"
+  },
+  {
+    "name": "罗敏",
+    "phone_masked": "138****0139",
+    "phone_tail": "0139",
+    "member_level": "普通",
+    "tags": [
+      "沉睡客户",
+      "新客"
+    ],
+    "created_at": "2026-02-22T12:00:00+08:00"
+  },
+  {
+    "name": "吴娟",
+    "phone_masked": "138****0140",
+    "phone_tail": "0140",
+    "member_level": "普通",
+    "tags": [
+      "通勤",
+      "新客",
+      "品质偏好"
+    ],
+    "created_at": "2025-10-17T12:00:00+08:00"
+  },
+  {
+    "name": "郭红",
+    "phone_masked": "138****0141",
+    "phone_tail": "0141",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "通勤"
+    ],
+    "created_at": "2026-09-28T12:00:00+08:00"
+  },
+  {
+    "name": "朱娜",
+    "phone_masked": "138****0142",
+    "phone_tail": "0142",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-12-25T12:00:00+08:00"
+  },
+  {
+    "name": "马超",
+    "phone_masked": "138****0143",
+    "phone_tail": "0143",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "高频复购",
+      "通勤"
+    ],
+    "created_at": "2026-10-20T12:00:00+08:00"
+  },
+  {
+    "name": "徐磊",
+    "phone_masked": "138****0144",
+    "phone_tail": "0144",
+    "member_level": "银卡",
+    "tags": [
+      "母婴",
+      "高频复购",
+      "通勤"
+    ],
+    "created_at": "2026-07-25T12:00:00+08:00"
+  },
+  {
+    "name": "黄超",
+    "phone_masked": "138****0145",
+    "phone_tail": "0145",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-10-01T12:00:00+08:00"
+  },
+  {
+    "name": "吴玉兰",
+    "phone_masked": "138****0146",
+    "phone_tail": "0146",
+    "member_level": "普通",
+    "tags": [
+      "新客",
+      "高频复购"
+    ],
+    "created_at": "2025-06-06T12:00:00+08:00"
+  },
+  {
+    "name": "刘平",
+    "phone_masked": "138****0147",
+    "phone_tail": "0147",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "新客"
+    ],
+    "created_at": "2026-03-14T12:00:00+08:00"
+  },
+  {
+    "name": "刘强",
+    "phone_masked": "138****0148",
+    "phone_tail": "0148",
+    "member_level": "普通",
+    "tags": [
+      "促销敏感"
+    ],
+    "created_at": "2026-06-07T12:00:00+08:00"
+  },
+  {
+    "name": "张磊",
+    "phone_masked": "138****0149",
+    "phone_tail": "0149",
+    "member_level": "金卡",
+    "tags": [
+      "运动",
+      "促销敏感",
+      "母婴"
+    ],
+    "created_at": "2025-02-06T12:00:00+08:00"
+  },
+  {
+    "name": "徐强",
+    "phone_masked": "138****0150",
+    "phone_tail": "0150",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "售后频繁",
+      "品质偏好"
+    ],
+    "created_at": "2025-03-15T12:00:00+08:00"
+  },
+  {
+    "name": "王涛",
+    "phone_masked": "138****0151",
+    "phone_tail": "0151",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "促销敏感"
+    ],
+    "created_at": "2026-10-03T12:00:00+08:00"
+  },
+  {
+    "name": "王涛",
+    "phone_masked": "138****0152",
+    "phone_tail": "0152",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2025-01-19T12:00:00+08:00"
+  },
+  {
+    "name": "张芳",
+    "phone_masked": "138****0153",
+    "phone_tail": "0153",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "品质偏好",
+      "价格敏感"
+    ],
+    "created_at": "2025-08-07T12:00:00+08:00"
+  },
+  {
+    "name": "马鹏",
+    "phone_masked": "138****0154",
+    "phone_tail": "0154",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好",
+      "新客",
+      "价格敏感"
+    ],
+    "created_at": "2025-08-06T12:00:00+08:00"
+  },
+  {
+    "name": "刘鑫",
+    "phone_masked": "138****0155",
+    "phone_tail": "0155",
+    "member_level": "金卡",
+    "tags": [
+      "高频复购",
+      "品质偏好"
+    ],
+    "created_at": "2025-01-18T12:00:00+08:00"
+  },
+  {
+    "name": "杨敏",
+    "phone_masked": "138****0156",
+    "phone_tail": "0156",
+    "member_level": "普通",
+    "tags": [
+      "运动",
+      "品质偏好",
+      "新客"
+    ],
+    "created_at": "2025-11-03T12:00:00+08:00"
+  },
+  {
+    "name": "孙子涵",
+    "phone_masked": "138****0157",
+    "phone_tail": "0157",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "价格敏感",
+      "促销敏感"
+    ],
+    "created_at": "2026-09-04T12:00:00+08:00"
+  },
+  {
+    "name": "徐丽",
+    "phone_masked": "138****0158",
+    "phone_tail": "0158",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "促销敏感",
+      "新客"
+    ],
+    "created_at": "2025-12-04T12:00:00+08:00"
+  },
+  {
+    "name": "张桂英",
+    "phone_masked": "138****0159",
+    "phone_tail": "0159",
+    "member_level": "银卡",
+    "tags": [
+      "售后频繁",
+      "通勤"
+    ],
+    "created_at": "2026-07-01T12:00:00+08:00"
+  },
+  {
+    "name": "罗红",
+    "phone_masked": "138****0160",
+    "phone_tail": "0160",
+    "member_level": "金卡",
+    "tags": [
+      "品质偏好",
+      "通勤"
+    ],
+    "created_at": "2025-01-21T12:00:00+08:00"
+  },
+  {
+    "name": "徐雪",
+    "phone_masked": "138****0161",
+    "phone_tail": "0161",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-01-18T12:00:00+08:00"
+  },
+  {
+    "name": "朱平",
+    "phone_masked": "138****0162",
+    "phone_tail": "0162",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "新客"
+    ],
+    "created_at": "2026-04-05T12:00:00+08:00"
+  },
+  {
+    "name": "徐飞",
+    "phone_masked": "138****0163",
+    "phone_tail": "0163",
+    "member_level": "普通",
+    "tags": [
+      "新客"
+    ],
+    "created_at": "2026-06-05T12:00:00+08:00"
+  },
+  {
+    "name": "张杰",
+    "phone_masked": "138****0164",
+    "phone_tail": "0164",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2025-06-09T12:00:00+08:00"
+  },
+  {
+    "name": "郭雪",
+    "phone_masked": "138****0165",
+    "phone_tail": "0165",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2025-01-02T12:00:00+08:00"
+  },
+  {
+    "name": "徐浩然",
+    "phone_masked": "138****0166",
+    "phone_tail": "0166",
+    "member_level": "银卡",
+    "tags": [
+      "促销敏感"
+    ],
+    "created_at": "2025-10-21T12:00:00+08:00"
+  },
+  {
+    "name": "陈磊",
+    "phone_masked": "138****0167",
+    "phone_tail": "0167",
+    "member_level": "普通",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2026-09-27T12:00:00+08:00"
+  },
+  {
+    "name": "朱涛",
+    "phone_masked": "138****0168",
+    "phone_tail": "0168",
+    "member_level": "银卡",
+    "tags": [
+      "运动"
+    ],
+    "created_at": "2025-02-23T12:00:00+08:00"
+  },
+  {
+    "name": "吴飞",
+    "phone_masked": "138****0169",
+    "phone_tail": "0169",
+    "member_level": "银卡",
+    "tags": [
+      "沉睡客户",
+      "品质偏好",
+      "促销敏感"
+    ],
+    "created_at": "2025-12-29T12:00:00+08:00"
+  },
+  {
+    "name": "林浩然",
+    "phone_masked": "138****0170",
+    "phone_tail": "0170",
+    "member_level": "银卡",
+    "tags": [
+      "促销敏感",
+      "运动"
+    ],
+    "created_at": "2025-07-26T12:00:00+08:00"
+  },
+  {
+    "name": "吴飞",
+    "phone_masked": "138****0171",
+    "phone_tail": "0171",
+    "member_level": "普通",
+    "tags": [
+      "新客",
+      "沉睡客户",
+      "促销敏感"
+    ],
+    "created_at": "2026-02-27T12:00:00+08:00"
+  },
+  {
+    "name": "王鹏",
+    "phone_masked": "138****0172",
+    "phone_tail": "0172",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好",
+      "高频复购"
+    ],
+    "created_at": "2025-05-31T12:00:00+08:00"
+  },
+  {
+    "name": "刘杰",
+    "phone_masked": "138****0173",
+    "phone_tail": "0173",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁"
+    ],
+    "created_at": "2025-08-07T12:00:00+08:00"
+  },
+  {
+    "name": "何强",
+    "phone_masked": "138****0174",
+    "phone_tail": "0174",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2026-03-28T12:00:00+08:00"
+  },
+  {
+    "name": "高浩然",
+    "phone_masked": "138****0175",
+    "phone_tail": "0175",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-09-12T12:00:00+08:00"
+  },
+  {
+    "name": "王明",
+    "phone_masked": "138****0176",
+    "phone_tail": "0176",
+    "member_level": "普通",
+    "tags": [
+      "通勤"
+    ],
+    "created_at": "2026-08-19T12:00:00+08:00"
+  },
+  {
+    "name": "孙勇",
+    "phone_masked": "138****0177",
+    "phone_tail": "0177",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-01-14T12:00:00+08:00"
+  },
+  {
+    "name": "徐鑫",
+    "phone_masked": "138****0178",
+    "phone_tail": "0178",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-01-21T12:00:00+08:00"
+  },
+  {
+    "name": "林红",
+    "phone_masked": "138****0179",
+    "phone_tail": "0179",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "价格敏感",
+      "高频复购"
+    ],
+    "created_at": "2026-10-22T12:00:00+08:00"
+  },
+  {
+    "name": "周洋",
+    "phone_masked": "138****0180",
+    "phone_tail": "0180",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购",
+      "售后频繁",
+      "沉睡客户"
+    ],
+    "created_at": "2026-01-06T12:00:00+08:00"
+  },
+  {
+    "name": "刘敏",
+    "phone_masked": "138****0181",
+    "phone_tail": "0181",
+    "member_level": "普通",
+    "tags": [
+      "高频复购",
+      "促销敏感",
+      "运动"
+    ],
+    "created_at": "2025-03-09T12:00:00+08:00"
+  },
+  {
+    "name": "郭娜",
+    "phone_masked": "138****0182",
+    "phone_tail": "0182",
+    "member_level": "银卡",
+    "tags": [
+      "新客"
+    ],
+    "created_at": "2026-01-16T12:00:00+08:00"
+  },
+  {
+    "name": "朱娜",
+    "phone_masked": "138****0183",
+    "phone_tail": "0183",
+    "member_level": "银卡",
+    "tags": [
+      "促销敏感"
+    ],
+    "created_at": "2025-09-10T12:00:00+08:00"
+  },
+  {
+    "name": "杨华",
+    "phone_masked": "138****0184",
+    "phone_tail": "0184",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购",
+      "品质偏好"
+    ],
+    "created_at": "2025-05-02T12:00:00+08:00"
+  },
+  {
+    "name": "何鑫",
+    "phone_masked": "138****0185",
+    "phone_tail": "0185",
+    "member_level": "黑卡",
+    "tags": [],
+    "created_at": "2025-10-07T12:00:00+08:00"
+  },
+  {
+    "name": "林敏",
+    "phone_masked": "138****0186",
+    "phone_tail": "0186",
+    "member_level": "银卡",
+    "tags": [
+      "售后频繁",
+      "价格敏感"
+    ],
+    "created_at": "2025-11-10T12:00:00+08:00"
+  },
+  {
+    "name": "张涛",
+    "phone_masked": "138****0187",
+    "phone_tail": "0187",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2025-03-25T12:00:00+08:00"
+  },
+  {
+    "name": "徐强",
+    "phone_masked": "138****0188",
+    "phone_tail": "0188",
+    "member_level": "普通",
+    "tags": [
+      "新客",
+      "运动"
+    ],
+    "created_at": "2025-07-08T12:00:00+08:00"
+  },
+  {
+    "name": "杨鑫",
+    "phone_masked": "138****0189",
+    "phone_tail": "0189",
+    "member_level": "普通",
+    "tags": [
+      "价格敏感",
+      "售后频繁",
+      "沉睡客户"
+    ],
+    "created_at": "2026-09-27T12:00:00+08:00"
+  },
+  {
+    "name": "赵浩然",
+    "phone_masked": "138****0190",
+    "phone_tail": "0190",
+    "member_level": "普通",
+    "tags": [
+      "品质偏好",
+      "通勤"
+    ],
+    "created_at": "2025-05-03T12:00:00+08:00"
+  },
+  {
+    "name": "林艳",
+    "phone_masked": "138****0191",
+    "phone_tail": "0191",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁"
+    ],
+    "created_at": "2025-11-10T12:00:00+08:00"
+  },
+  {
+    "name": "王晨",
+    "phone_masked": "138****0192",
+    "phone_tail": "0192",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购",
+      "母婴"
+    ],
+    "created_at": "2025-08-20T12:00:00+08:00"
+  },
+  {
+    "name": "胡玉兰",
+    "phone_masked": "138****0193",
+    "phone_tail": "0193",
+    "member_level": "普通",
+    "tags": [
+      "母婴",
+      "新客",
+      "运动"
+    ],
+    "created_at": "2025-06-19T12:00:00+08:00"
+  },
+  {
+    "name": "孙子涵",
+    "phone_masked": "138****0194",
+    "phone_tail": "0194",
+    "member_level": "银卡",
+    "tags": [
+      "高频复购",
+      "通勤"
+    ],
+    "created_at": "2026-08-22T12:00:00+08:00"
+  },
+  {
+    "name": "朱芳",
+    "phone_masked": "138****0195",
+    "phone_tail": "0195",
+    "member_level": "黑卡",
+    "tags": [
+      "品质偏好"
+    ],
+    "created_at": "2026-01-14T12:00:00+08:00"
+  },
+  {
+    "name": "徐丽",
+    "phone_masked": "138****0196",
+    "phone_tail": "0196",
+    "member_level": "普通",
+    "tags": [
+      "售后频繁",
+      "运动"
+    ],
+    "created_at": "2025-03-03T12:00:00+08:00"
+  },
+  {
+    "name": "朱磊",
+    "phone_masked": "138****0197",
+    "phone_tail": "0197",
+    "member_level": "银卡",
+    "tags": [
+      "运动",
+      "价格敏感"
+    ],
+    "created_at": "2025-11-14T12:00:00+08:00"
+  },
+  {
+    "name": "罗超",
+    "phone_masked": "138****0198",
+    "phone_tail": "0198",
+    "member_level": "普通",
+    "tags": [],
+    "created_at": "2026-08-26T12:00:00+08:00"
+  },
+  {
+    "name": "胡涛",
+    "phone_masked": "138****0199",
+    "phone_tail": "0199",
+    "member_level": "普通",
+    "tags": [
+      "价格敏感"
+    ],
+    "created_at": "2026-06-17T12:00:00+08:00"
+  },
+  {
+    "name": "罗华",
+    "phone_masked": "138****0200",
+    "phone_tail": "0200",
+    "member_level": "银卡",
+    "tags": [],
+    "created_at": "2026-07-04T12:00:00+08:00"
+  }
+]

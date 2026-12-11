@@ -1,0 +1,38 @@
+{
+  "raw_train": 1500,
+  "raw_test": 338,
+  "train_removed_duplicates": 0,
+  "train_conflicts": 0,
+  "test_removed_duplicates": 66,
+  "test_conflicts": 0,
+  "train_removed_test_overlap": 240,
+  "train": 1134,
+  "dev": 126,
+  "test": 272,
+  "train_distribution": {
+    "商品咨询": 189,
+    "团购核销": 189,
+    "退款售后": 189,
+    "配送查询": 189,
+    "转人工": 189,
+    "账号问题": 189
+  },
+  "dev_distribution": {
+    "商品咨询": 21,
+    "团购核销": 21,
+    "退款售后": 21,
+    "配送查询": 21,
+    "转人工": 21,
+    "账号问题": 21
+  },
+  "test_distribution": {
+    "商品咨询": 42,
+    "团购核销": 51,
+    "退款售后": 49,
+    "配送查询": 45,
+    "转人工": 42,
+    "账号问题": 43
+  },
+  "seed": 42,
+  "dev_ratio": 0.1
+}

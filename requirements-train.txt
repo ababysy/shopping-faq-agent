@@ -1,0 +1,14 @@
+# 本机训练依赖（使用 RTX 4060；与容器依赖分离）
+torch>=2.5
+transformers>=4.45
+scikit-learn>=1.5
+pandas>=2.2
+numpy>=1.26
+jieba>=0.42
+matplotlib>=3.9
+tqdm>=4.66
+modelscope>=1.20
+onnx>=1.17
+onnxruntime>=1.20
+optimum[exporters]>=1.23
+pytest>=8.0

@@ -1,0 +1,1 @@
+{"original_train": 1134, "real_labeled_kept": 2816, "real_test": 300, "real_train_added": 2516, "paraphrase_added": 2160, "expanded_train": 5810, "expanded_distribution": {"团购核销": 563, "账号问题": 566, "退款售后": 840, "转人工": 596, "商品咨询": 1998, "配送查询": 1247}, "real_test_distribution": {"商品咨询": 174, "配送查询": 83, "转人工": 7, "退款售后": 35, "账号问题": 1}}

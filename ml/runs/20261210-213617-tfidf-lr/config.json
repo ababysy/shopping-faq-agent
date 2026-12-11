@@ -1,0 +1,13 @@
+{
+  "model": "tfidf-logreg",
+  "C": 5.0,
+  "max_features": 30000,
+  "ngram_range": [
+    1,
+    3
+  ],
+  "seed": 42,
+  "train_size": 1134,
+  "dev_size": 126,
+  "test_size": 272
+}
