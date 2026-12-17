@@ -29,13 +29,13 @@ class Settings(BaseSettings):
     tz: str = "Asia/Shanghai"
     rate_limit_per_minute: int = 30
 
-    # 数据服务（云端单容器可设为 sqlite:///./data/shop.db 与 REDIS_URL=memory）
-    database_url: str = "postgresql+psycopg://shop:shop_dev_password@localhost:5432/shop_assistant"
+    # 数据服务（默认零依赖开箱即用；如需 PostgreSQL / Redis 可在 .env 中配置）
+    database_url: str = "sqlite:///./data/shop.db"
     qdrant_url: str = "http://localhost:6333"
     qdrant_mode: str = "local"  # 本机与单容器默认嵌入式；server 仅保留兼容
     qdrant_path: str = "./data/qdrant_local"
     qdrant_api_key: str | None = None
-    redis_url: str = "redis://localhost:6379/0"
+    redis_url: str = "memory"
 
     # 会话
     session_ttl_seconds: int = 86400

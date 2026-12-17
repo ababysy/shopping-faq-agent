@@ -2,6 +2,8 @@
 
 《深度学习实践》大作业 · 进阶题 4 · 电商客服 FAQ 自动应答。
 
+**在线演示**：https://shopping-faq-agent.onrender.com （Render 免费版，连续 15 分钟无访问会自动休眠，首次打开需等待约 20–40 秒唤醒）
+
 一个面向顾客与商家的电商客服问答系统：
 
 - **顾客端**：寒暄秒回、常见 FAQ 检索、复杂问题由 LangGraph Agent 拆解并调用订单/物流/政策工具，必要时调用售后政策子 Agent。
@@ -11,36 +13,39 @@
 
 本仓库只包含可运行代码、数据、实验脚本和技术文档；课程报告、演示视频、开发日志不在仓库中。
 
-## 快速启动（Windows 本机原生服务）
+## 快速启动（零外部依赖，克隆即用）
 
-前置：Windows 11、PostgreSQL 16、Redis、Python 3.13。详细安装见 [环境指南](docs/06-环境搭建与运行指南.md)。
+无需安装 PostgreSQL 或 Redis（默认自动使用本地 SQLite + 进程内记忆 + 嵌入式 Qdrant），只需要 **Python 3.11–3.13**：
 
 ```powershell
 git clone https://github.com/ababysy/shopping-faq-agent.git
 cd shopping-faq-agent
-py -3.13 -m venv .venv
-.\.venv\Scripts\activate
+python -m venv .venv
+.\.venv\Scripts\activate          # macOS/Linux 用：source .venv/bin/activate
 pip install -r requirements.txt
-python scripts\download_models.py
-copy .env.example .env          # 填入 DEEPSEEK_API_KEY
+python scripts/download_models.py
+copy .env.example .env            # 可选：填入 DEEPSEEK_API_KEY 获得完整 Agent 能力；不填也可使用 FAQ 与规则兜底
+uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
 
-首次运行前创建数据库（已存在则跳过）：
+启动后打开 `http://localhost:8000`；健康检查 `http://localhost:8000/health` 应五项全绿（`app/postgres/qdrant/redis/models`）。
 
-```powershell
-psql -U postgres -c "CREATE USER shop WITH PASSWORD 'shop_dev_password';"
-psql -U postgres -c "CREATE DATABASE shop_assistant OWNER shop;"
-```
+> 如需在 Windows 本机接入 PostgreSQL 16 + Redis 原生服务，可在 `.env` 中配置 `DATABASE_URL` / `REDIS_URL` 并运行 `powershell -ExecutionPolicy Bypass -File scripts\start_dev.ps1`（详见 [环境指南](docs/06-环境搭建与运行指南.md)）。
 
-Redis 默认读取 `E:\Redis`，其他位置设置 `REDIS_HOME`。启动：
+## 云端部署（Render 公网访问）
 
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts\start_dev.ps1
-```
+仓库内置 `Dockerfile` 与 `render.yaml`，支持零外部数据库单容器部署（自动使用 SQLite + 内存会话记忆，并在镜像构建阶段拉取 ONNX 模型、预热 Qdrant 索引）：
 
-打开 `http://localhost:8000`；健康检查 `http://localhost:8000/health` 应五项全绿（`app/postgres/qdrant/redis/models`）。
+1. 登录 [Render Dashboard](https://dashboard.render.com) 并授权连接 GitHub 账号。
+2. 点击右上角 **New + → Blueprint**，选择仓库 `ababysy/shopping-faq-agent` 并点击 **Connect**（会自动读取根目录的 `render.yaml` 与 `Dockerfile`）。
+3. 在环境变量提示中填入 `DEEPSEEK_API_KEY`，点击 **Apply** 开始构建。
 
-> Qdrant 使用客户端本地模式（`data/qdrant_local`），不需要单独启动服务端。
+约 3–5 分钟构建完成且状态变为 **Live** 后，即可通过 Render 分配的 `https://<service>.onrender.com` 公网链接访问（`/health` 作为健康检查路径）。
+
+> 说明：
+> - 聊天接口默认开启每 IP 每分钟 30 次限流（可通过环境变量 `RATE_LIMIT_PER_MINUTE` 调整，`0` 为关闭）。
+> - Render 免费版连续 15 分钟无访问会自动休眠，下次打开需等待约 20–40 秒自动唤醒；且免费版容器文件系统为临时存储，重启后对话记录会重置并重新导入种子数据。
+> - 如需在自有服务器用 Docker 运行：`docker build -t shopping-faq-agent . && docker run -d -p 8000:7860 -e DEEPSEEK_API_KEY=你的Key shopping-faq-agent`。
 
 ## 模型与数据
 
