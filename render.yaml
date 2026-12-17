@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: shopping-faq-agent
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:///./data/shop.db
+      - key: REDIS_URL
+        value: memory
+      - key: QDRANT_MODE
+        value: local
+      - key: RATE_LIMIT_PER_MINUTE
+        value: "30"

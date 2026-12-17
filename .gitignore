@@ -30,6 +30,9 @@ data/raw/*
 data/processed/augmented/*
 !data/processed/augmented/.gitkeep
 data/qdrant_local/
+data/*.db
+data/*.db-wal
+data/*.db-shm
 
 # ===== 训练产物 =====
 ml/runs/**/model/

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+import os
 
 import numpy as np
 import onnxruntime as ort
@@ -20,8 +21,14 @@ class OnnxEmbedder:
             raise FileNotFoundError(f"embedding model not found: {self.model_path}")
         if not tokenizer_file.exists():
             raise FileNotFoundError(f"embedding tokenizer not found: {tokenizer_file}")
+        sess_opts = ort.SessionOptions()
+        threads = int(os.getenv("ORT_NUM_THREADS", "0") or 0)
+        if threads > 0:
+            sess_opts.intra_op_num_threads = threads
+            sess_opts.inter_op_num_threads = 1
+            sess_opts.enable_cpu_mem_arena = False
         self.session = ort.InferenceSession(
-            str(self.model_path), providers=["CPUExecutionProvider"]
+            str(self.model_path), sess_options=sess_opts, providers=["CPUExecutionProvider"]
         )
         self.tokenizer = Tokenizer.from_file(str(tokenizer_file))
         self.tokenizer.enable_truncation(max_length=max_len)

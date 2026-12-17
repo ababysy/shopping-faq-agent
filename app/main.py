@@ -6,13 +6,16 @@ import asyncio
 import json
 import logging
 import re
+import threading
+import time
 import uuid
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
 from pathlib import Path
 
 import redis
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
@@ -22,6 +25,7 @@ from .agents.merchant import MerchantAgent
 from .config import get_settings
 from .db import check_db, ensure_chat_session, init_db, log_chat_message
 from .faq import FAQEngine
+from .rag import vector_store
 from .rag.vector_store import get_qdrant
 from .schemas import ChatRequest, ChatResponse, FaqSearchResponse
 from .seed import seed_all
@@ -39,6 +43,35 @@ customer_agent = CustomerAgent(faq_engine)
 merchant_agent = MerchantAgent()
 ORDER_RE = re.compile(r"SO\d{10}")
 TOOL_HINTS = ("我的订单", "订单号", "物流", "到哪", "快递单号", "催发货", "推荐", "有没有货", "库存", "小了", "大了", "不合适", "不合身", "穿不下", "挤脚", "夹脚", "偏小", "偏大", "不合脚", "穿不上", "尺码不对")
+# ponytail: 单进程滑动窗口 IP 限流（上限 5000 IP）；多实例部署请改用网关或 Redis 限流
+_RATE_LOCK = threading.Lock()
+_RATE_BUCKETS: dict[str, deque[float]] = {}
+
+
+def _enforce_rate_limit(http_request: Request) -> None:
+    limit = settings.rate_limit_per_minute
+    if limit <= 0:
+        return
+    forwarded = http_request.headers.get("x-forwarded-for", "")
+    client_ip = (
+        forwarded.split(",")[0].strip()
+        if forwarded
+        else (http_request.client.host if http_request.client else "unknown")
+    )
+    now = time.monotonic()
+    cutoff = now - 60.0
+    with _RATE_LOCK:
+        bucket = _RATE_BUCKETS.get(client_ip)
+        if bucket is None:
+            if len(_RATE_BUCKETS) >= 5000:
+                _RATE_BUCKETS.clear()
+            bucket = deque()
+            _RATE_BUCKETS[client_ip] = bucket
+        while bucket and bucket[0] <= cutoff:
+            bucket.popleft()
+        if len(bucket) >= limit:
+            raise HTTPException(status_code=429, detail="请求过于频繁，请稍后再试。")
+        bucket.append(now)
 
 
 @asynccontextmanager
@@ -78,13 +111,15 @@ def _check_postgres() -> str:
 
 def _check_qdrant() -> str:
     try:
-        get_qdrant().get_collections()
+        vector_store.check_health()
         return "ok"
     except Exception as exc:  # noqa: BLE001
         return f"error: {exc.__class__.__name__}"
 
 
 def _check_redis() -> str:
+    if memory.is_memory_mode():
+        return "ok"
     try:
         client = redis.Redis.from_url(
             settings.redis_url, socket_timeout=2, socket_connect_timeout=2
@@ -218,7 +253,8 @@ def version() -> dict:
 
 
 @app.post("/api/chat/customer", response_model=ChatResponse)
-def chat_customer(request: ChatRequest) -> ChatResponse:
+def chat_customer(request: ChatRequest, http_request: Request) -> ChatResponse:
+    _enforce_rate_limit(http_request)
     session_id = _prepare_session(request.session_id, "customer", request.customer_id)
     result = _customer_answer(request.message, session_id, request.customer_id)
     _log_turn(session_id, request.message, result)
@@ -226,7 +262,8 @@ def chat_customer(request: ChatRequest) -> ChatResponse:
 
 
 @app.post("/api/chat/customer/stream")
-async def chat_customer_stream(request: ChatRequest) -> StreamingResponse:
+async def chat_customer_stream(request: ChatRequest, http_request: Request) -> StreamingResponse:
+    _enforce_rate_limit(http_request)
     session_id = _prepare_session(request.session_id, "customer", request.customer_id)
     return StreamingResponse(
         _stream_turn("customer", request.message, session_id, request.customer_id),
@@ -236,7 +273,8 @@ async def chat_customer_stream(request: ChatRequest) -> StreamingResponse:
 
 
 @app.post("/api/chat/merchant", response_model=ChatResponse)
-def chat_merchant(request: ChatRequest) -> ChatResponse:
+def chat_merchant(request: ChatRequest, http_request: Request) -> ChatResponse:
+    _enforce_rate_limit(http_request)
     session_id = _prepare_session(request.session_id, "merchant")
     result = _merchant_answer(request.message, session_id)
     _log_turn(session_id, request.message, result)
@@ -244,7 +282,8 @@ def chat_merchant(request: ChatRequest) -> ChatResponse:
 
 
 @app.post("/api/chat/merchant/stream")
-async def chat_merchant_stream(request: ChatRequest) -> StreamingResponse:
+async def chat_merchant_stream(request: ChatRequest, http_request: Request) -> StreamingResponse:
+    _enforce_rate_limit(http_request)
     session_id = _prepare_session(request.session_id, "merchant")
     return StreamingResponse(
         _stream_turn("merchant", request.message, session_id),

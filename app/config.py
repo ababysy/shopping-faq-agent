@@ -1,6 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -23,14 +24,15 @@ class Settings(BaseSettings):
 
     # 应用
     app_host: str = "0.0.0.0"
-    app_port: int = 8000
+    app_port: int = Field(default=8000, validation_alias=AliasChoices("PORT", "APP_PORT"))
     log_level: str = "INFO"
     tz: str = "Asia/Shanghai"
+    rate_limit_per_minute: int = 30
 
-    # 数据服务
+    # 数据服务（云端单容器可设为 sqlite:///./data/shop.db 与 REDIS_URL=memory）
     database_url: str = "postgresql+psycopg://shop:shop_dev_password@localhost:5432/shop_assistant"
     qdrant_url: str = "http://localhost:6333"
-    qdrant_mode: str = "local"  # 本机默认嵌入式；server 仅保留兼容
+    qdrant_mode: str = "local"  # 本机与单容器默认嵌入式；server 仅保留兼容
     qdrant_path: str = "./data/qdrant_local"
     qdrant_api_key: str | None = None
     redis_url: str = "redis://localhost:6379/0"

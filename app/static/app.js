@@ -479,6 +479,11 @@
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload)
     });
+    if (response.status === 429) {
+      const rateErr = new Error('请求太频繁，请稍后再试。');
+      rateErr.rateLimited = true;
+      throw rateErr;
+    }
     if (!response.ok || !response.body) throw new Error('stream unavailable');
 
     let streamError = null;
@@ -547,14 +552,22 @@
     try {
       await streamTurn(mode, message, assistant);
     } catch (error) {
-      try {
-        await fallbackTurn(mode, message, assistant);
-      } catch (fallbackError) {
+      if (error && error.rateLimited) {
         assistant.streaming = false;
         assistant.error = true;
         assistant.status = '';
-        assistant.text = '服务暂时不可用，请稍后重试。';
+        assistant.text = error.message;
         renderAll();
+      } else {
+        try {
+          await fallbackTurn(mode, message, assistant);
+        } catch (fallbackError) {
+          assistant.streaming = false;
+          assistant.error = true;
+          assistant.status = '';
+          assistant.text = '服务暂时不可用，请稍后重试。';
+          renderAll();
+        }
       }
     } finally {
       setBusy(false);

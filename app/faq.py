@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import os
 import re
 import time
 from pathlib import Path
@@ -74,8 +75,14 @@ class FAQEngine:
         intent_path = resolve_path(self.settings.intent_model_path)
         tokenizer_path = resolve_path(self.settings.intent_tokenizer_path)
         try:
+            sess_opts = ort.SessionOptions()
+            threads = int(os.getenv("ORT_NUM_THREADS", "0") or 0)
+            if threads > 0:
+                sess_opts.intra_op_num_threads = threads
+                sess_opts.inter_op_num_threads = 1
+                sess_opts.enable_cpu_mem_arena = False
             self.intent_session = ort.InferenceSession(
-                str(intent_path), providers=["CPUExecutionProvider"]
+                str(intent_path), sess_options=sess_opts, providers=["CPUExecutionProvider"]
             )
             tokenizer_file = tokenizer_path / "tokenizer.json"
             self.intent_tokenizer = Tokenizer.from_file(str(tokenizer_file))

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import threading
 import uuid
 from functools import lru_cache
 from pathlib import Path
@@ -17,6 +18,8 @@ logger = logging.getLogger(__name__)
 
 COLLECTION = "kb_faq"
 VECTOR_SIZE = 512
+# ponytail: 嵌入式本地 Qdrant 底层为单连接 SQLite，全局锁避免多线程并发冲突；多 worker 请切 QDRANT_MODE=server
+_QDRANT_LOCK = threading.RLock()
 
 
 @lru_cache(maxsize=1)
@@ -34,17 +37,18 @@ def get_qdrant() -> QdrantClient:
 
 
 def ensure_collection() -> None:
-    client = get_qdrant()
-    try:
-        exists = client.collection_exists(COLLECTION)
-    except AttributeError:
-        exists = COLLECTION in {item.name for item in client.get_collections().collections}
-    if not exists:
-        client.create_collection(
-            collection_name=COLLECTION,
-            vectors_config=models.VectorParams(size=VECTOR_SIZE, distance=models.Distance.COSINE),
-        )
-        logger.info("created qdrant collection %s", COLLECTION)
+    with _QDRANT_LOCK:
+        client = get_qdrant()
+        try:
+            exists = client.collection_exists(COLLECTION)
+        except AttributeError:
+            exists = COLLECTION in {item.name for item in client.get_collections().collections}
+        if not exists:
+            client.create_collection(
+                collection_name=COLLECTION,
+                vectors_config=models.VectorParams(size=VECTOR_SIZE, distance=models.Distance.COSINE),
+            )
+            logger.info("created qdrant collection %s", COLLECTION)
 
 
 def _point_id(question: str) -> str:
@@ -90,11 +94,13 @@ def _load_rows() -> list[dict]:
 
 
 def ingest_defaults() -> int:
-    """幂等写入自建 FAQ + 清洗后的真实 FAQ；返回写入条数。"""
+    """幂等写入自建 FAQ + 清洗后的真实 FAQ；已有完整索引时跳过重复向量化。"""
     ensure_collection()
-    client = get_qdrant()
     rows = _load_rows()
     if not rows:
+        return 0
+    if count() >= len(rows):
+        logger.info("faq index already populated (%s points), skipping re-ingest", len(rows))
         return 0
 
     embedder = get_embedder()
@@ -111,29 +117,32 @@ def ingest_defaults() -> int:
                 payload=row,
             )
         )
-    for start in range(0, len(points), 64):
-        client.upsert(collection_name=COLLECTION, points=points[start : start + 64])
+    with _QDRANT_LOCK:
+        client = get_qdrant()
+        for start in range(0, len(points), 64):
+            client.upsert(collection_name=COLLECTION, points=points[start : start + 64])
     logger.info("ingested %s faq points", len(points))
     return len(points)
 
 
 def search(query_vector: list[float], top_k: int = 5) -> list[dict]:
-    client = get_qdrant()
-    if hasattr(client, "query_points"):
-        response = client.query_points(
-            collection_name=COLLECTION,
-            query=query_vector,
-            limit=top_k,
-            with_payload=True,
-        )
-        hits = response.points
-    else:
-        hits = client.search(
-            collection_name=COLLECTION,
-            query_vector=query_vector,
-            limit=top_k,
-            with_payload=True,
-        )
+    with _QDRANT_LOCK:
+        client = get_qdrant()
+        if hasattr(client, "query_points"):
+            response = client.query_points(
+                collection_name=COLLECTION,
+                query=query_vector,
+                limit=top_k,
+                with_payload=True,
+            )
+            hits = response.points
+        else:
+            hits = client.search(
+                collection_name=COLLECTION,
+                query_vector=query_vector,
+                limit=top_k,
+                with_payload=True,
+            )
     return [
         {
             "score": float(hit.score),
@@ -147,8 +156,14 @@ def search(query_vector: list[float], top_k: int = 5) -> list[dict]:
     ]
 
 
+def check_health() -> None:
+    with _QDRANT_LOCK:
+        get_qdrant().get_collections()
+
+
 def count() -> int:
     try:
-        return get_qdrant().count(collection_name=COLLECTION, exact=True).count
+        with _QDRANT_LOCK:
+            return get_qdrant().count(collection_name=COLLECTION, exact=True).count
     except Exception:  # noqa: BLE001
         return 0
